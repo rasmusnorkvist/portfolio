@@ -1,8 +1,255 @@
 {
-  "updatedAt": "2026-11-28T18:39:14.276Z",
+  "updatedAt": "2026-11-29T00:12:15.023Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
-  "topArtists": [],
-  "topTracks": [],
+  "recentlyPlayed": [
+    {
+      "name": "La Vie en rose",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Portfolio",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
+      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
+      "durationMs": 448000,
+      "playedAt": "2026-11-28T20:39:08.136Z"
+    },
+    {
+      "name": "The Final Countdown",
+      "artists": [
+        "Europe"
+      ],
+      "album": "The Final Countdown (Expanded Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f5e30500f0eec7d92b159eae",
+      "url": "https://open.spotify.com/track/3MrRksHupTVEQ7YbA0FsZK",
+      "durationMs": 310333,
+      "playedAt": "2026-11-28T07:44:47.220Z"
+    },
+    {
+      "name": "Boogie Wonderland (with The Emotions)",
+      "artists": [
+        "Earth, Wind & Fire",
+        "The Emotions"
+      ],
+      "album": "I Am",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738b2238ebc2b233ba73b8c4ca",
+      "url": "https://open.spotify.com/track/6ztstiyZL6FXzh4aG46ZPD",
+      "durationMs": 288408,
+      "playedAt": "2026-11-28T02:38:37.900Z"
+    },
+    {
+      "name": "Nacka (Omåttligt kära)",
+      "artists": [
+        "Magnus Uggla"
+      ],
+      "album": "Alla tolkningar",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273adc9c005dc9091b40898360a",
+      "url": "https://open.spotify.com/track/3FYL6Iyu2QW7dPyNdLSDVg",
+      "durationMs": 174038,
+      "playedAt": "2026-11-28T02:32:32.771Z"
+    },
+    {
+      "name": "Strövtåg i hembygden",
+      "artists": [
+        "Mando Diao"
+      ],
+      "album": "Infruset",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f144ec3afc933daaa226d356",
+      "url": "https://open.spotify.com/track/7KOegFQMd13ETQry4A6Tu1",
+      "durationMs": 249573,
+      "playedAt": "2026-11-28T02:29:41.764Z"
+    },
+    {
+      "name": "Välkommen hem",
+      "artists": [
+        "Labyrint",
+        "Dani M"
+      ],
+      "album": "Labababa",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738fd5c8d8cfa248e74a28e933",
+      "url": "https://open.spotify.com/track/5KMaxztlP8LUwAKN9bUKIN",
+      "durationMs": 246773,
+      "playedAt": "2026-11-28T02:25:35.270Z"
+    },
+    {
+      "name": "17 år",
+      "artists": [
+        "Veronica Maggio"
+      ],
+      "album": "Och vinnaren är...",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b8f600439b138e7fdceb5c93",
+      "url": "https://open.spotify.com/track/7MzmBmyI9KkyQJaPNLdtUi",
+      "durationMs": 220520,
+      "playedAt": "2026-11-28T02:21:31.457Z"
+    },
+    {
+      "name": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+      "artists": [
+        "Elton John"
+      ],
+      "album": "Honky Chateau",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
+      "url": "https://open.spotify.com/track/3gdewACMIVMEWVbyb8O9sY",
+      "durationMs": 281613,
+      "playedAt": "2026-11-28T02:17:53.986Z"
+    },
+    {
+      "name": "Sierra Leone",
+      "artists": [
+        "Frank Ocean"
+      ],
+      "album": "channel ORANGE",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737aede4855f6d0d738012e2e5",
+      "url": "https://open.spotify.com/track/1HwbgJAU9PZ7YbzKgVgoIF",
+      "durationMs": 148760,
+      "playedAt": "2026-11-28T02:13:15.374Z"
+    },
+    {
+      "name": "Les Champs-Elysées",
+      "artists": [
+        "Joe Dassin"
+      ],
+      "album": "Les Champs-Elysées",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273159a5ce13b0c1657c87b96bc",
+      "url": "https://open.spotify.com/track/4VWbPQUPvLes814r6T11Jz",
+      "durationMs": 157626,
+      "playedAt": "2026-11-28T02:10:49.673Z"
+    }
+  ],
+  "topArtists": [
+    {
+      "name": "Gotts Street Park",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
+      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
+      "genres": []
+    },
+    {
+      "name": "Jan Johansson",
+      "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
+      "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
+      "genres": []
+    },
+    {
+      "name": "Shaolin Cowboy",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb30171dbe9e6e4d5ee9ed6ce7",
+      "url": "https://open.spotify.com/artist/3SLV96o2Xa4oOZpSl5FwgD",
+      "genres": []
+    },
+    {
+      "name": "Marvin Gaye",
+      "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
+      "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
+      "genres": []
+    },
+    {
+      "name": "Jurassic 5",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2b867caebf8d276cfed1a62d",
+      "url": "https://open.spotify.com/artist/6wFId9Jhuf9AKVzWboOj2B",
+      "genres": []
+    },
+    {
+      "name": "Frank Ocean",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebee3123e593174208f9754fab",
+      "url": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM",
+      "genres": []
+    },
+    {
+      "name": "Quincy Jones",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebe79e47fbc540635fd5e18e4d",
+      "url": "https://open.spotify.com/artist/3rxIQc9kWT6Ueg4BhnOwRK",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
+      "genres": []
+    }
+  ],
+  "topTracks": [
+    {
+      "name": "Wake Me Up",
+      "artists": [
+        "Gotts Street Park",
+        "Olive Jones"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
+      "durationMs": 183520
+    },
+    {
+      "name": "Réveiller (feat. manon)",
+      "artists": [
+        "Shaolin Cowboy",
+        "manon"
+      ],
+      "album": "Réveiller (feat. manon)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273edb1f6dcd264e388165841c5",
+      "url": "https://open.spotify.com/track/51oib6a2dRu2f6x8OMMphQ",
+      "durationMs": 289787
+    },
+    {
+      "name": "Nico's Theme",
+      "artists": [
+        "Gotts Street Park"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/4zuMNnWY2jRnkacaf5Ar7L",
+      "durationMs": 167698
+    },
+    {
+      "name": "Flowers",
+      "artists": [
+        "Gotts Street Park",
+        "Pip Millett"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/6GajDyFJHM8Zu0Ix1l7ih0",
+      "durationMs": 205720
+    },
+    {
+      "name": "Next Time Around",
+      "artists": [
+        "Shaolin Cowboy"
+      ],
+      "album": "Next Time Around",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
+      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
+      "durationMs": 259347
+    },
+    {
+      "name": "Gånglek från Älvdalen",
+      "artists": [
+        "Jan Johansson"
+      ],
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/5xFJjgYxqi2utu8m4yftYY",
+      "durationMs": 118466
+    },
+    {
+      "name": "Shape Of America",
+      "artists": [
+        "Gotts Street Park",
+        "Sofia and the Antoinettes"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/6ET37KSyZN4tlJDFRbvKRO",
+      "durationMs": 209866
+    },
+    {
+      "name": "Funky Nassau, Pt. 1",
+      "artists": [
+        "The Beginning Of The End"
+      ],
+      "album": "Funky Nassau",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273284af40b44c3a7ff32bb3258",
+      "url": "https://open.spotify.com/track/6OymZ7ZOficHvs1GTJXsGg",
+      "durationMs": 186301
+    }
+  ],
   "featuredPlaylists": []
 }
