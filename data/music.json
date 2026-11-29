@@ -1,118 +1,119 @@
 {
-  "updatedAt": "2026-11-29T16:41:37.809Z",
+  "updatedAt": "2026-11-29T22:58:22.310Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "La Vie en rose",
+      "name": "indigo dream",
+      "artists": [
+        "berlioz"
+      ],
+      "album": "open this wall",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
+      "url": "https://open.spotify.com/track/72OVeVhPXF4I23Cy63Jk3T",
+      "durationMs": 174209,
+      "playedAt": "2026-11-29T21:41:15.620Z"
+    },
+    {
+      "name": "r&r",
+      "artists": [
+        "berlioz"
+      ],
+      "album": "jazz is for ordinary people",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273cdd39f5ecd10c9cb64d13383",
+      "url": "https://open.spotify.com/track/32NMmAVohuSJeiYuuiVUbo",
+      "durationMs": 207500,
+      "playedAt": "2026-11-29T21:39:23.280Z"
+    },
+    {
+      "name": "la danse",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "la danse",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d7897d963bec410f95093a08",
+      "url": "https://open.spotify.com/track/16Nq0qHvB1ine1dG2OOhbX",
+      "durationMs": 177136,
+      "playedAt": "2026-11-29T21:35:58.783Z"
+    },
+    {
+      "name": "la danse",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "la danse",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d7897d963bec410f95093a08",
+      "url": "https://open.spotify.com/track/16Nq0qHvB1ine1dG2OOhbX",
+      "durationMs": 177136,
+      "playedAt": "2026-11-29T20:58:51.284Z"
+    },
+    {
+      "name": "Pull Up To The Bumper",
       "artists": [
         "Grace Jones"
       ],
-      "album": "Portfolio",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
-      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
-      "durationMs": 448000,
-      "playedAt": "2026-11-28T20:39:08.136Z"
+      "album": "Nightclubbing",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
+      "url": "https://open.spotify.com/track/653Fi3bqMxQQQmjw72ur6G",
+      "durationMs": 281693,
+      "playedAt": "2026-11-29T20:56:35.045Z"
     },
     {
-      "name": "The Final Countdown",
+      "name": "wash my sins away",
       "artists": [
-        "Europe"
+        "berlioz"
       ],
-      "album": "The Final Countdown (Expanded Edition)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f5e30500f0eec7d92b159eae",
-      "url": "https://open.spotify.com/track/3MrRksHupTVEQ7YbA0FsZK",
-      "durationMs": 310333,
-      "playedAt": "2026-11-28T07:44:47.220Z"
+      "album": "wash my sins away",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c06f9a008c07fcfc0849f2b0",
+      "url": "https://open.spotify.com/track/4narDGRW69BFMIPpgCrh6b",
+      "durationMs": 232500,
+      "playedAt": "2026-11-29T20:56:03.510Z"
     },
     {
-      "name": "Boogie Wonderland (with The Emotions)",
+      "name": "joycelyn's dance",
       "artists": [
-        "Earth, Wind & Fire",
-        "The Emotions"
+        "berlioz"
       ],
-      "album": "I Am",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738b2238ebc2b233ba73b8c4ca",
-      "url": "https://open.spotify.com/track/6ztstiyZL6FXzh4aG46ZPD",
-      "durationMs": 288408,
-      "playedAt": "2026-11-28T02:38:37.900Z"
+      "album": "open this wall",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
+      "url": "https://open.spotify.com/track/3z0JwddAR5GASTxnKExIw1",
+      "durationMs": 198500,
+      "playedAt": "2026-11-29T20:52:13.979Z"
     },
     {
-      "name": "Nacka (Omåttligt kära)",
+      "name": "free fall",
       "artists": [
-        "Magnus Uggla"
+        "berlioz"
       ],
-      "album": "Alla tolkningar",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273adc9c005dc9091b40898360a",
-      "url": "https://open.spotify.com/track/3FYL6Iyu2QW7dPyNdLSDVg",
-      "durationMs": 174038,
-      "playedAt": "2026-11-28T02:32:32.771Z"
+      "album": "open this wall",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
+      "url": "https://open.spotify.com/track/5Y5yeohdp8olNuxyBAQeWp",
+      "durationMs": 207000,
+      "playedAt": "2026-11-29T20:48:58.459Z"
     },
     {
-      "name": "Strövtåg i hembygden",
+      "name": "hot slow",
       "artists": [
-        "Mando Diao"
+        "berlioz"
       ],
-      "album": "Infruset",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f144ec3afc933daaa226d356",
-      "url": "https://open.spotify.com/track/7KOegFQMd13ETQry4A6Tu1",
-      "durationMs": 249573,
-      "playedAt": "2026-11-28T02:29:41.764Z"
+      "album": "open this wall",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
+      "url": "https://open.spotify.com/track/2hIPKg0LBYhZYmwZS6eQ20",
+      "durationMs": 215500,
+      "playedAt": "2026-11-29T20:32:28.060Z"
     },
     {
-      "name": "Välkommen hem",
+      "name": "miro",
       "artists": [
-        "Labyrint",
-        "Dani M"
+        "berlioz",
+        "Ted Jasper"
       ],
-      "album": "Labababa",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738fd5c8d8cfa248e74a28e933",
-      "url": "https://open.spotify.com/track/5KMaxztlP8LUwAKN9bUKIN",
-      "durationMs": 246773,
-      "playedAt": "2026-11-28T02:25:35.270Z"
-    },
-    {
-      "name": "17 år",
-      "artists": [
-        "Veronica Maggio"
-      ],
-      "album": "Och vinnaren är...",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b8f600439b138e7fdceb5c93",
-      "url": "https://open.spotify.com/track/7MzmBmyI9KkyQJaPNLdtUi",
-      "durationMs": 220520,
-      "playedAt": "2026-11-28T02:21:31.457Z"
-    },
-    {
-      "name": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
-      "artists": [
-        "Elton John"
-      ],
-      "album": "Honky Chateau",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
-      "url": "https://open.spotify.com/track/3gdewACMIVMEWVbyb8O9sY",
-      "durationMs": 281613,
-      "playedAt": "2026-11-28T02:17:53.986Z"
-    },
-    {
-      "name": "Sierra Leone",
-      "artists": [
-        "Frank Ocean"
-      ],
-      "album": "channel ORANGE",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737aede4855f6d0d738012e2e5",
-      "url": "https://open.spotify.com/track/1HwbgJAU9PZ7YbzKgVgoIF",
-      "durationMs": 148760,
-      "playedAt": "2026-11-28T02:13:15.374Z"
-    },
-    {
-      "name": "Les Champs-Elysées",
-      "artists": [
-        "Joe Dassin"
-      ],
-      "album": "Les Champs-Elysées",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273159a5ce13b0c1657c87b96bc",
-      "url": "https://open.spotify.com/track/4VWbPQUPvLes814r6T11Jz",
-      "durationMs": 157626,
-      "playedAt": "2026-11-28T02:10:49.673Z"
+      "album": "miro",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273890d984a3943b5c1982cccba",
+      "url": "https://open.spotify.com/track/0kRMltaFIzcXkSbWZVBgMM",
+      "durationMs": 200000,
+      "playedAt": "2026-11-29T20:28:55.544Z"
     }
   ],
   "topArtists": [
