@@ -1,52 +1,106 @@
 {
-  "updatedAt": "2026-11-29T22:58:22.310Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-11-30T04:02:44.759Z",
+  "nowPlaying": {
+    "name": "Stressin over Nothin",
+    "artists": [
+      "Greasy Rhysy"
+    ],
+    "album": "A Soundscape to Escape",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738b879de2b8cf2ec6f23c3131",
+    "url": "https://open.spotify.com/track/5xEEn2UZ7PlfDEdMrbbLIt",
+    "durationMs": 368500,
+    "isPlaying": true,
+    "progressMs": 150346
+  },
   "recentlyPlayed": [
     {
-      "name": "indigo dream",
+      "name": "Nightclubbing",
       "artists": [
-        "berlioz"
+        "Grace Jones"
       ],
-      "album": "open this wall",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
-      "url": "https://open.spotify.com/track/72OVeVhPXF4I23Cy63Jk3T",
-      "durationMs": 174209,
-      "playedAt": "2026-11-29T21:41:15.620Z"
+      "album": "Nightclubbing",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c3a83072adb1a52cac58afa7",
+      "url": "https://open.spotify.com/track/2z5H8hqgbNcFs8Wl2deUhy",
+      "durationMs": 307359,
+      "playedAt": "2026-11-30T03:25:29.662Z"
     },
     {
-      "name": "r&r",
+      "name": "Papaya - Colonna sonora del film \"La polizia ha le mani legate\"",
       "artists": [
-        "berlioz"
+        "Stelvio Cipriani",
+        "Grace Jones"
       ],
-      "album": "jazz is for ordinary people",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273cdd39f5ecd10c9cb64d13383",
-      "url": "https://open.spotify.com/track/32NMmAVohuSJeiYuuiVUbo",
-      "durationMs": 207500,
-      "playedAt": "2026-11-29T21:39:23.280Z"
+      "album": "Best Tracks",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273fd512518e94e15595942ef71",
+      "url": "https://open.spotify.com/track/271g5wz5wpxPOuaQkXeMmm",
+      "durationMs": 150929,
+      "playedAt": "2026-11-30T00:25:38.983Z"
     },
     {
-      "name": "la danse",
+      "name": "Private Life",
       "artists": [
-        "berlioz",
-        "Ted Jasper"
+        "Grace Jones"
       ],
-      "album": "la danse",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d7897d963bec410f95093a08",
-      "url": "https://open.spotify.com/track/16Nq0qHvB1ine1dG2OOhbX",
-      "durationMs": 177136,
-      "playedAt": "2026-11-29T21:35:58.783Z"
+      "album": "Warm Leatherette",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27305b37836a754d791ccda1833",
+      "url": "https://open.spotify.com/track/4qJUooADlW9fJEsinSNYko",
+      "durationMs": 313553,
+      "playedAt": "2026-11-30T00:23:11.270Z"
     },
     {
-      "name": "la danse",
+      "name": "My Jamaican Guy",
       "artists": [
-        "berlioz",
-        "Ted Jasper"
+        "Grace Jones"
       ],
-      "album": "la danse",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d7897d963bec410f95093a08",
-      "url": "https://open.spotify.com/track/16Nq0qHvB1ine1dG2OOhbX",
-      "durationMs": 177136,
-      "playedAt": "2026-11-29T20:58:51.284Z"
+      "album": "Living My Life",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f6444fcc31e511e194104c94",
+      "url": "https://open.spotify.com/track/7zcC5yZZp1IKnI73ztsIaE",
+      "durationMs": 362293,
+      "playedAt": "2026-11-30T00:17:47.682Z"
+    },
+    {
+      "name": "Slave To The Rhythm - 7\" Edit",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Island Life",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731f87d28f015af5d7cca3255e",
+      "url": "https://open.spotify.com/track/5XRwve2qvKJz5cOMI8arbO",
+      "durationMs": 262800,
+      "playedAt": "2026-11-30T00:11:48.382Z"
+    },
+    {
+      "name": "Walking In The Rain",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Nightclubbing",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c3a83072adb1a52cac58afa7",
+      "url": "https://open.spotify.com/track/6eQ40FpOWggK5iKl3khLyp",
+      "durationMs": 258786,
+      "playedAt": "2026-11-30T00:07:28.583Z"
+    },
+    {
+      "name": "Slave To The Rhythm - Hot Blooded Version",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Private Life: The Compass Point Sessions",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27342076f3afa79624ace2cb9d4",
+      "url": "https://open.spotify.com/track/3di2SUB3jU1v5HPQCkc84L",
+      "durationMs": 498840,
+      "playedAt": "2026-11-30T00:03:12.873Z"
+    },
+    {
+      "name": "I've Seen That Face Before (Libertango)",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Nightclubbing",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
+      "url": "https://open.spotify.com/track/4QHfFzsVXbLewUmI2UMel5",
+      "durationMs": 270466,
+      "playedAt": "2026-11-29T23:52:35.986Z"
     },
     {
       "name": "Pull Up To The Bumper",
@@ -57,63 +111,18 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
       "url": "https://open.spotify.com/track/653Fi3bqMxQQQmjw72ur6G",
       "durationMs": 281693,
-      "playedAt": "2026-11-29T20:56:35.045Z"
+      "playedAt": "2026-11-29T23:45:34.762Z"
     },
     {
-      "name": "wash my sins away",
+      "name": "La Vie en rose",
       "artists": [
-        "berlioz"
+        "Grace Jones"
       ],
-      "album": "wash my sins away",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c06f9a008c07fcfc0849f2b0",
-      "url": "https://open.spotify.com/track/4narDGRW69BFMIPpgCrh6b",
-      "durationMs": 232500,
-      "playedAt": "2026-11-29T20:56:03.510Z"
-    },
-    {
-      "name": "joycelyn's dance",
-      "artists": [
-        "berlioz"
-      ],
-      "album": "open this wall",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
-      "url": "https://open.spotify.com/track/3z0JwddAR5GASTxnKExIw1",
-      "durationMs": 198500,
-      "playedAt": "2026-11-29T20:52:13.979Z"
-    },
-    {
-      "name": "free fall",
-      "artists": [
-        "berlioz"
-      ],
-      "album": "open this wall",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
-      "url": "https://open.spotify.com/track/5Y5yeohdp8olNuxyBAQeWp",
-      "durationMs": 207000,
-      "playedAt": "2026-11-29T20:48:58.459Z"
-    },
-    {
-      "name": "hot slow",
-      "artists": [
-        "berlioz"
-      ],
-      "album": "open this wall",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c1c672fa0dd740c2db9e66ae",
-      "url": "https://open.spotify.com/track/2hIPKg0LBYhZYmwZS6eQ20",
-      "durationMs": 215500,
-      "playedAt": "2026-11-29T20:32:28.060Z"
-    },
-    {
-      "name": "miro",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "miro",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273890d984a3943b5c1982cccba",
-      "url": "https://open.spotify.com/track/0kRMltaFIzcXkSbWZVBgMM",
-      "durationMs": 200000,
-      "playedAt": "2026-11-29T20:28:55.544Z"
+      "album": "Portfolio",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
+      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
+      "durationMs": 448000,
+      "playedAt": "2026-11-29T23:40:56.087Z"
     }
   ],
   "topArtists": [
