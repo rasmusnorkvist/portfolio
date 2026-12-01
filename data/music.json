@@ -1,8 +1,168 @@
 {
-  "updatedAt": "2026-11-30T15:56:39.584Z",
+  "updatedAt": "2026-12-01T06:29:32.534Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
-  "topArtists": [],
+  "recentlyPlayed": [
+    {
+      "name": "Luffaren och katten - Reissumies ja kissa",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/7m2lgKvmxh03D9x9YtffG9",
+      "durationMs": 185520,
+      "playedAt": "2026-12-01T02:00:48.342Z"
+    },
+    {
+      "name": "Halta Eriksson - Ontuva Eriksson",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/6fimM7VosVyPAKgw9Dvi2d",
+      "durationMs": 258333,
+      "playedAt": "2026-12-01T01:57:41.792Z"
+    },
+    {
+      "name": "Gå på du vandringsman - Reppu ja reissumies",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/5rdYouqHkUeGqWBSK5B3xf",
+      "durationMs": 168640,
+      "playedAt": "2026-12-01T01:53:16.287Z"
+    },
+    {
+      "name": "Solgnuttan och trollet - Päivänsäde ja menninkäinen",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/1qv4EB0I7mqLRtDx2PFr2x",
+      "durationMs": 198400,
+      "playedAt": "2026-12-01T01:50:26.738Z"
+    },
+    {
+      "name": "Nog finns det här i världen att sjunga - Lauluni aiheet",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/24BBYj3sUhz6anhK2lmEFc",
+      "durationMs": 166266,
+      "playedAt": "2026-12-01T01:47:08.343Z"
+    },
+    {
+      "name": "Kalle Tappinens samba",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/4QzREe4a5KrRhnIBcDgKY7",
+      "durationMs": 270026,
+      "playedAt": "2026-12-01T01:44:22.200Z"
+    },
+    {
+      "name": "Stopets spår - Tuopin jäljet",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/7cgdqEgm8pB3R5Trd7DzW5",
+      "durationMs": 174040,
+      "playedAt": "2026-12-01T01:39:37.163Z"
+    },
+    {
+      "name": "Konstas fina vals - Konstan parempi valssi",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/07C2j4OKJHnt8ViZqvNBlu",
+      "durationMs": 159360,
+      "playedAt": "2026-12-01T01:36:43.295Z"
+    },
+    {
+      "name": "Den gråtande flöjten - Itkevä huilu",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/1OgjAUGX2VMRfPoLZNx1VI",
+      "durationMs": 213666,
+      "playedAt": "2026-12-01T01:34:03.697Z"
+    },
+    {
+      "name": "Den ståndaktige gossens jenka - Totisen pojan jenkka",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/6TCEi6beiFKuZy398FoWD5",
+      "durationMs": 233613,
+      "playedAt": "2026-12-01T01:30:30.178Z"
+    }
+  ],
+  "topArtists": [
+    {
+      "name": "Gotts Street Park",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
+      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
+      "genres": []
+    },
+    {
+      "name": "Marvin Gaye",
+      "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
+      "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
+      "genres": []
+    },
+    {
+      "name": "Shaolin Cowboy",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb30171dbe9e6e4d5ee9ed6ce7",
+      "url": "https://open.spotify.com/artist/3SLV96o2Xa4oOZpSl5FwgD",
+      "genres": []
+    },
+    {
+      "name": "Jurassic 5",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2b867caebf8d276cfed1a62d",
+      "url": "https://open.spotify.com/artist/6wFId9Jhuf9AKVzWboOj2B",
+      "genres": []
+    },
+    {
+      "name": "Frank Ocean",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebee3123e593174208f9754fab",
+      "url": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM",
+      "genres": []
+    },
+    {
+      "name": "Jan Johansson",
+      "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
+      "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
+      "genres": []
+    },
+    {
+      "name": "The Beginning Of The End",
+      "imageUrl": "https://i.scdn.co/image/ab67616d0000b273284af40b44c3a7ff32bb3258",
+      "url": "https://open.spotify.com/artist/5dS6VBacLLPyLDAfK3B0OR",
+      "genres": []
+    }
+  ],
   "topTracks": [
     {
       "name": "Wake Me Up",
@@ -27,6 +187,48 @@
       "durationMs": 289787
     },
     {
+      "name": "Next Time Around",
+      "artists": [
+        "Shaolin Cowboy"
+      ],
+      "album": "Next Time Around",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
+      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
+      "durationMs": 259347
+    },
+    {
+      "name": "deep in it",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "deep in it",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
+      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
+      "durationMs": 154862
+    },
+    {
+      "name": "Funky Nassau, Pt. 1",
+      "artists": [
+        "The Beginning Of The End"
+      ],
+      "album": "Funky Nassau",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273284af40b44c3a7ff32bb3258",
+      "url": "https://open.spotify.com/track/6OymZ7ZOficHvs1GTJXsGg",
+      "durationMs": 186301
+    },
+    {
+      "name": "nyc in 1940",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "nyc in 1940",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
+      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
+      "durationMs": 156611
+    },
+    {
       "name": "Nico's Theme",
       "artists": [
         "Gotts Street Park"
@@ -46,47 +248,6 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
       "url": "https://open.spotify.com/track/6GajDyFJHM8Zu0Ix1l7ih0",
       "durationMs": 205720
-    },
-    {
-      "name": "Next Time Around",
-      "artists": [
-        "Shaolin Cowboy"
-      ],
-      "album": "Next Time Around",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
-      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
-      "durationMs": 259347
-    },
-    {
-      "name": "Gånglek från Älvdalen",
-      "artists": [
-        "Jan Johansson"
-      ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/5xFJjgYxqi2utu8m4yftYY",
-      "durationMs": 118466
-    },
-    {
-      "name": "Shape Of America",
-      "artists": [
-        "Gotts Street Park",
-        "Sofia and the Antoinettes"
-      ],
-      "album": "Somewhere Between",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
-      "url": "https://open.spotify.com/track/6ET37KSyZN4tlJDFRbvKRO",
-      "durationMs": 209866
-    },
-    {
-      "name": "Funky Nassau, Pt. 1",
-      "artists": [
-        "The Beginning Of The End"
-      ],
-      "album": "Funky Nassau",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273284af40b44c3a7ff32bb3258",
-      "url": "https://open.spotify.com/track/6OymZ7ZOficHvs1GTJXsGg",
-      "durationMs": 186301
     }
   ],
   "featuredPlaylists": []
