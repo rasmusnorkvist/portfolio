@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-01T06:29:32.534Z",
+  "updatedAt": "2026-12-02T03:23:13.915Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Den ståndaktige gossens jenka - Totisen pojan jenkka",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/6TCEi6beiFKuZy398FoWD5",
+      "durationMs": 233613,
+      "playedAt": "2026-12-01T16:46:05.001Z"
+    },
+    {
+      "name": "Farfars halmhatt - Isoisän olkihattu",
+      "artists": [
+        "Cornelis Vreeswijk"
+      ],
+      "album": "En spjutkastares visor",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
+      "url": "https://open.spotify.com/track/0ok2AdCWAfxVNz5qGyGREi",
+      "durationMs": 187453,
+      "playedAt": "2026-12-01T16:42:11.302Z"
+    },
     {
       "name": "Luffaren och katten - Reissumies ja kissa",
       "artists": [
@@ -89,28 +111,6 @@
       "url": "https://open.spotify.com/track/07C2j4OKJHnt8ViZqvNBlu",
       "durationMs": 159360,
       "playedAt": "2026-12-01T01:36:43.295Z"
-    },
-    {
-      "name": "Den gråtande flöjten - Itkevä huilu",
-      "artists": [
-        "Cornelis Vreeswijk"
-      ],
-      "album": "En spjutkastares visor",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
-      "url": "https://open.spotify.com/track/1OgjAUGX2VMRfPoLZNx1VI",
-      "durationMs": 213666,
-      "playedAt": "2026-12-01T01:34:03.697Z"
-    },
-    {
-      "name": "Den ståndaktige gossens jenka - Totisen pojan jenkka",
-      "artists": [
-        "Cornelis Vreeswijk"
-      ],
-      "album": "En spjutkastares visor",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b17a7d2239868c64204ed127",
-      "url": "https://open.spotify.com/track/6TCEi6beiFKuZy398FoWD5",
-      "durationMs": 233613,
-      "playedAt": "2026-12-01T01:30:30.178Z"
     }
   ],
   "topArtists": [
