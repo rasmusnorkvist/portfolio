@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:23:13.915Z",
+  "updatedAt": "2026-12-03T02:52:13.610Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
@@ -115,12 +115,6 @@
   ],
   "topArtists": [
     {
-      "name": "Gotts Street Park",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
-      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
-      "genres": []
-    },
-    {
       "name": "Marvin Gaye",
       "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
       "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
@@ -142,6 +136,12 @@
       "name": "Jurassic 5",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2b867caebf8d276cfed1a62d",
       "url": "https://open.spotify.com/artist/6wFId9Jhuf9AKVzWboOj2B",
+      "genres": []
+    },
+    {
+      "name": "Gotts Street Park",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
+      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
       "genres": []
     },
     {
@@ -229,25 +229,24 @@
       "durationMs": 156611
     },
     {
-      "name": "Nico's Theme",
+      "name": "What's Golden",
       "artists": [
-        "Gotts Street Park"
+        "Jurassic 5"
       ],
-      "album": "Somewhere Between",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
-      "url": "https://open.spotify.com/track/4zuMNnWY2jRnkacaf5Ar7L",
-      "durationMs": 167698
+      "album": "Power In Numbers",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a99e0e8509401d186b6a56f1",
+      "url": "https://open.spotify.com/track/3ptikEjKbpbXvJtOosLMuH",
+      "durationMs": 188560
     },
     {
-      "name": "Flowers",
+      "name": "Die Mauer",
       "artists": [
-        "Gotts Street Park",
-        "Pip Millett"
+        "Ebba Grön"
       ],
-      "album": "Somewhere Between",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
-      "url": "https://open.spotify.com/track/6GajDyFJHM8Zu0Ix1l7ih0",
-      "durationMs": 205720
+      "album": "Ebba Grön",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
+      "url": "https://open.spotify.com/track/524avnOQAmyULv2CjQAmrn",
+      "durationMs": 244573
     }
   ],
   "featuredPlaylists": []
