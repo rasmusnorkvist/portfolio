@@ -1,14 +1,120 @@
 {
-  "updatedAt": "2026-12-05T12:24:06.954Z",
+  "updatedAt": "2026-12-05T20:46:30.211Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
-  "topArtists": [
+  "recentlyPlayed": [
     {
-      "name": "berlioz",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
-      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
-      "genres": []
+      "name": "Positively 4th Street",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "Bob Dylan's Greatest Hits",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e4020e52e777e32a4b8d8bb5",
+      "url": "https://open.spotify.com/track/6q9rNSvE59IVT3ZlEorvYb",
+      "durationMs": 233533,
+      "playedAt": "2026-12-05T19:42:36.652Z"
     },
+    {
+      "name": "Shelter from the Storm",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "Blood On The Tracks",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733b5e52dc6433b80b060ce1df",
+      "url": "https://open.spotify.com/track/3y4Uza6K58JXQ7RYya8ZI5",
+      "durationMs": 300862,
+      "playedAt": "2026-12-05T19:38:46.117Z"
+    },
+    {
+      "name": "It's All Over Now, Baby Blue",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "Bringing It All Back Home",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273017ebe3583ccc27baf4b9eeb",
+      "url": "https://open.spotify.com/track/4EgKcG7aswxVfQEqa3dl8S",
+      "durationMs": 253331,
+      "playedAt": "2026-12-05T19:33:48.266Z"
+    },
+    {
+      "name": "Girl from the North Country",
+      "artists": [
+        "Bob Dylan",
+        "Johnny Cash"
+      ],
+      "album": "Nashville Skyline",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d2796d29db72c9d7f9083fe0",
+      "url": "https://open.spotify.com/track/4K1imZQQ0yKtJ40vGmUajS",
+      "durationMs": 224153,
+      "playedAt": "2026-12-05T19:29:37.952Z"
+    },
+    {
+      "name": "I Want You",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "Blonde On Blonde",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738ca88d5178d1ac6f679f144f",
+      "url": "https://open.spotify.com/track/7tJQ4Ekp2vN3NlI3vJJW3v",
+      "durationMs": 188602,
+      "playedAt": "2026-12-05T19:25:56.828Z"
+    },
+    {
+      "name": "Tangled up in Blue",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "Blood On The Tracks",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733b5e52dc6433b80b060ce1df",
+      "url": "https://open.spotify.com/track/6Vcwr9tb3ZLO63F8DL8cqu",
+      "durationMs": 340775,
+      "playedAt": "2026-12-05T19:22:51.263Z"
+    },
+    {
+      "name": "The Man in Me",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "New Morning",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27300395da7ce063ed4b1d202bd",
+      "url": "https://open.spotify.com/track/7xRemq7GLu0Tbqe9OckG87",
+      "durationMs": 191683,
+      "playedAt": "2026-12-05T19:17:13.467Z"
+    },
+    {
+      "name": "Lay, Lady, Lay",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "Nashville Skyline",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d2796d29db72c9d7f9083fe0",
+      "url": "https://open.spotify.com/track/4uYwlMp841PLJmj1gJJwIq",
+      "durationMs": 201387,
+      "playedAt": "2026-12-05T19:14:04.866Z"
+    },
+    {
+      "name": "Don't Think Twice, It's All Right",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "The Freewheelin' Bob Dylan",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c7f7596cd80cbd6436086f80",
+      "url": "https://open.spotify.com/track/2WOjLF83vqjit2Zh4B69V3",
+      "durationMs": 220888,
+      "playedAt": "2026-12-05T19:10:46.445Z"
+    },
+    {
+      "name": "Mr. Tambourine Man",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "album": "Bringing It All Back Home",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273017ebe3583ccc27baf4b9eeb",
+      "url": "https://open.spotify.com/track/3RkQ3UwOyPqpIiIvGVewuU",
+      "durationMs": 326706,
+      "playedAt": "2026-12-05T19:07:08.565Z"
+    }
+  ],
+  "topArtists": [
     {
       "name": "Marvin Gaye",
       "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
@@ -25,6 +131,12 @@
       "name": "Jurassic 5",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2b867caebf8d276cfed1a62d",
       "url": "https://open.spotify.com/artist/6wFId9Jhuf9AKVzWboOj2B",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
       "genres": []
     },
     {
@@ -53,17 +165,6 @@
     }
   ],
   "topTracks": [
-    {
-      "name": "deep in it",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "deep in it",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
-      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
-      "durationMs": 154862
-    },
     {
       "name": "Réveiller (feat. manon)",
       "artists": [
@@ -97,28 +198,6 @@
       "durationMs": 259347
     },
     {
-      "name": "nyc in 1940",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "nyc in 1940",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
-      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
-      "durationMs": 156611
-    },
-    {
-      "name": "la danse",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "la danse",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d7897d963bec410f95093a08",
-      "url": "https://open.spotify.com/track/16Nq0qHvB1ine1dG2OOhbX",
-      "durationMs": 177136
-    },
-    {
       "name": "What's Golden",
       "artists": [
         "Jurassic 5"
@@ -137,6 +216,37 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
       "url": "https://open.spotify.com/track/524avnOQAmyULv2CjQAmrn",
       "durationMs": 244573
+    },
+    {
+      "name": "La Vie en rose",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Portfolio",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
+      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
+      "durationMs": 448000
+    },
+    {
+      "name": "deep in it",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "deep in it",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
+      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
+      "durationMs": 154862
+    },
+    {
+      "name": "Funky Nassau, Pt. 1",
+      "artists": [
+        "The Beginning Of The End"
+      ],
+      "album": "Funky Nassau",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273284af40b44c3a7ff32bb3258",
+      "url": "https://open.spotify.com/track/6OymZ7ZOficHvs1GTJXsGg",
+      "durationMs": 186301
     }
   ],
   "featuredPlaylists": []
