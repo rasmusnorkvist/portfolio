@@ -1,7 +1,119 @@
 {
-  "updatedAt": "2026-12-04T21:47:16.971Z",
+  "updatedAt": "2026-12-05T03:18:26.737Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
+  "recentlyPlayed": [
+    {
+      "name": "Det är inte snön som faller",
+      "artists": [
+        "Anders F. Rönnblom"
+      ],
+      "album": "Det är inte snön som faller",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2734ea5475976439d029e6e6a08",
+      "url": "https://open.spotify.com/track/5EDUhfn84BfHrS26RZ5vef",
+      "durationMs": 255866,
+      "playedAt": "2026-12-04T17:04:22.710Z"
+    },
+    {
+      "name": "Juligen",
+      "artists": [
+        "Just D"
+      ],
+      "album": "Juligen",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d5bb99cd52da195675b2f2cd",
+      "url": "https://open.spotify.com/track/1MMeScdLmniNyO4WMuoIxb",
+      "durationMs": 168280,
+      "playedAt": "2026-12-04T17:00:09.810Z"
+    },
+    {
+      "name": "Tänd ett ljus",
+      "artists": [
+        "Triad"
+      ],
+      "album": "Tänd ett ljus",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737e60c24ad1a05a173534f0e5",
+      "url": "https://open.spotify.com/track/0WeT9UnF79pGH5ohYHsnD9",
+      "durationMs": 290333,
+      "playedAt": "2026-12-04T16:57:24.528Z"
+    },
+    {
+      "name": "Mer jul",
+      "artists": [
+        "Adolphson & Falk"
+      ],
+      "album": "Över tid och rum",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730224446f5c5c2c25bb34ed3d",
+      "url": "https://open.spotify.com/track/2UuBcEjO3nYMwS6rN84qDd",
+      "durationMs": 236115,
+      "playedAt": "2026-12-04T16:52:37.225Z"
+    },
+    {
+      "name": "Tomten är en kommunist",
+      "artists": [
+        "Henrik Dorsin",
+        "Gävle Symphony Orchestra"
+      ],
+      "album": "Finns här några snälla barn?",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a945b1da1dcf918beb866afe",
+      "url": "https://open.spotify.com/track/64oZ00t5Xrj2DcUzrfEJ8z",
+      "durationMs": 214626,
+      "playedAt": "2026-12-04T16:48:44.106Z"
+    },
+    {
+      "name": "Hetsig dans kring granen",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/2HheVI6ZFN2lKj70UKHoqK",
+      "durationMs": 254733,
+      "playedAt": "2026-12-04T16:43:47.297Z"
+    },
+    {
+      "name": "Hej tomtegubbar",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/2JtmQqIYJuRynylMUZNd26",
+      "durationMs": 26133,
+      "playedAt": "2026-12-04T16:39:32.621Z"
+    },
+    {
+      "name": "Glöggrecept",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/0pM2TjkUodcXMViclJAoXm",
+      "durationMs": 109000,
+      "playedAt": "2026-12-04T16:39:06.435Z"
+    },
+    {
+      "name": "Bjällerklang",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/5UJBtTdHXOSKm9GIWrv3o1",
+      "durationMs": 128199,
+      "playedAt": "2026-12-04T16:36:19.193Z"
+    },
+    {
+      "name": "Kalle och hans vänner",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/0i9gxjAL1ZmiLyY8PY5d3t",
+      "durationMs": 108600,
+      "playedAt": "2026-12-04T16:34:11.008Z"
+    }
+  ],
   "topArtists": [
     {
       "name": "berlioz",
@@ -52,6 +164,92 @@
       "genres": []
     }
   ],
-  "topTracks": [],
+  "topTracks": [
+    {
+      "name": "deep in it",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "deep in it",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
+      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
+      "durationMs": 154862
+    },
+    {
+      "name": "Réveiller (feat. manon)",
+      "artists": [
+        "Shaolin Cowboy",
+        "manon"
+      ],
+      "album": "Réveiller (feat. manon)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273edb1f6dcd264e388165841c5",
+      "url": "https://open.spotify.com/track/51oib6a2dRu2f6x8OMMphQ",
+      "durationMs": 289787
+    },
+    {
+      "name": "Wake Me Up",
+      "artists": [
+        "Gotts Street Park",
+        "Olive Jones"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
+      "durationMs": 183520
+    },
+    {
+      "name": "Next Time Around",
+      "artists": [
+        "Shaolin Cowboy"
+      ],
+      "album": "Next Time Around",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
+      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
+      "durationMs": 259347
+    },
+    {
+      "name": "nyc in 1940",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "nyc in 1940",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
+      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
+      "durationMs": 156611
+    },
+    {
+      "name": "la danse",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "la danse",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d7897d963bec410f95093a08",
+      "url": "https://open.spotify.com/track/16Nq0qHvB1ine1dG2OOhbX",
+      "durationMs": 177136
+    },
+    {
+      "name": "What's Golden",
+      "artists": [
+        "Jurassic 5"
+      ],
+      "album": "Power In Numbers",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a99e0e8509401d186b6a56f1",
+      "url": "https://open.spotify.com/track/3ptikEjKbpbXvJtOosLMuH",
+      "durationMs": 188560
+    },
+    {
+      "name": "Die Mauer",
+      "artists": [
+        "Ebba Grön"
+      ],
+      "album": "Ebba Grön",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
+      "url": "https://open.spotify.com/track/524avnOQAmyULv2CjQAmrn",
+      "durationMs": 244573
+    }
+  ],
   "featuredPlaylists": []
 }
