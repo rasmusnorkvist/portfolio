@@ -1,57 +1,202 @@
 {
-  "updatedAt": "2026-12-07T23:56:04.403Z",
+  "updatedAt": "2026-12-08T09:55:05.628Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
-  "topArtists": [
+  "recentlyPlayed": [
     {
-      "name": "Marvin Gaye",
-      "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
-      "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
-      "genres": []
+      "name": "Du ska va president",
+      "artists": [
+        "Imperiet"
+      ],
+      "album": "Kickar (Singlar 1981 - 1987)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
+      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
+      "durationMs": 256760,
+      "playedAt": "2026-12-08T05:58:56.415Z"
     },
     {
-      "name": "Shaolin Cowboy",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb30171dbe9e6e4d5ee9ed6ce7",
-      "url": "https://open.spotify.com/artist/3SLV96o2Xa4oOZpSl5FwgD",
-      "genres": []
+      "name": "Staten & kapitalet",
+      "artists": [
+        "Ebba Grön"
+      ],
+      "album": "Ebba Grön 1978 - 1982",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c12767a5b413c794d2c5a569",
+      "url": "https://open.spotify.com/track/4bofKUmzk2mYjUlsL3NVeF",
+      "durationMs": 326400,
+      "playedAt": "2026-12-08T03:27:56.774Z"
     },
     {
-      "name": "Jurassic 5",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2b867caebf8d276cfed1a62d",
-      "url": "https://open.spotify.com/artist/6wFId9Jhuf9AKVzWboOj2B",
-      "genres": []
+      "name": "Billy",
+      "artists": [
+        "Gyllene Tider"
+      ],
+      "album": "Gyllene Tider",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733d3042cb357eebb2a082c929",
+      "url": "https://open.spotify.com/track/2xAyr92heKfuPBlKbMCMUE",
+      "durationMs": 325400,
+      "playedAt": "2026-12-08T03:22:33.557Z"
     },
     {
-      "name": "berlioz",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
-      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
-      "genres": []
+      "name": "Ljudet av ett annat hjärta - 7\" Single",
+      "artists": [
+        "Gyllene Tider"
+      ],
+      "album": "Tidiga Tider: Bonuslåtar och alternativa versioner 79-81",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738a5d48e9a4aae22034a734a1",
+      "url": "https://open.spotify.com/track/1RYcpR7MhKbV3NSv787Su6",
+      "durationMs": 231480,
+      "playedAt": "2026-12-08T03:17:10.989Z"
     },
     {
-      "name": "Quincy Jones",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebe79e47fbc540635fd5e18e4d",
-      "url": "https://open.spotify.com/artist/3rxIQc9kWT6Ueg4BhnOwRK",
-      "genres": []
+      "name": "Gå & fiska!",
+      "artists": [
+        "Gyllene Tider"
+      ],
+      "album": "Konstpaus",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27391790de559a322c1c37283dd",
+      "url": "https://open.spotify.com/track/0qOaBijMN2tDbSDogOmhYC",
+      "durationMs": 237533,
+      "playedAt": "2026-12-08T03:13:22.447Z"
     },
     {
-      "name": "The Offline",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebe28d126e6a987488d1fcca63",
-      "url": "https://open.spotify.com/artist/6hk187bUA8NzTX9NFGppv9",
-      "genres": []
+      "name": "Sommartider",
+      "artists": [
+        "Gyllene Tider"
+      ],
+      "album": "Puls",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273224e2810a1ae1af0dbb0d487",
+      "url": "https://open.spotify.com/track/1d1BeKPNgaQ36wcxGqnfU3",
+      "durationMs": 202200,
+      "playedAt": "2026-12-08T03:09:27.993Z"
     },
     {
-      "name": "Ebba Grön",
-      "imageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
-      "url": "https://open.spotify.com/artist/2gvwV7CcpLmKyaE0fiSKI9",
-      "genres": []
+      "name": "När vi två blir en",
+      "artists": [
+        "Gyllene Tider"
+      ],
+      "album": "Moderna Tider",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2739ac2b55bb9a1d3ec1a350cd5",
+      "url": "https://open.spotify.com/track/2EKzS2s2VKnbQ7jxyk2WHi",
+      "durationMs": 188466,
+      "playedAt": "2026-12-08T03:06:08.790Z"
     },
     {
-      "name": "Cornelis Vreeswijk",
-      "imageUrl": "https://i.scdn.co/image/84522a0702bd39bbd7979254852358b914337e17",
-      "url": "https://open.spotify.com/artist/5B38ZGYpd0msq1LKOyz2r9",
-      "genres": []
+      "name": "Yes Box Allright",
+      "artists": [
+        "Hansson de Wolfe United"
+      ],
+      "album": "Retrospektiv",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d9088816620802081b752b3c",
+      "url": "https://open.spotify.com/track/7f08tuS6hPx5z11Muvo4lE",
+      "durationMs": 247896,
+      "playedAt": "2026-12-08T03:01:02.890Z"
+    },
+    {
+      "name": "Suddenly I See",
+      "artists": [
+        "KT Tunstall"
+      ],
+      "album": "Eye To The Telescope",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273183730e8038fa632b2c227da",
+      "url": "https://open.spotify.com/track/5p9XWUdvbUzmPCukOmwoU3",
+      "durationMs": 201706,
+      "playedAt": "2026-12-08T02:56:07.789Z"
+    },
+    {
+      "name": "Sweet Ride",
+      "artists": [
+        "Mando Diao"
+      ],
+      "album": "Bring 'Em In",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730f87a60900f0b0d58dcb3d0a",
+      "url": "https://open.spotify.com/track/27zSJ0RO1JdoTbXMpPDIMe",
+      "durationMs": 123800,
+      "playedAt": "2026-12-08T02:52:49.193Z"
     }
   ],
-  "topTracks": [],
+  "topArtists": [],
+  "topTracks": [
+    {
+      "name": "Réveiller (feat. manon)",
+      "artists": [
+        "Shaolin Cowboy",
+        "manon"
+      ],
+      "album": "Réveiller (feat. manon)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273edb1f6dcd264e388165841c5",
+      "url": "https://open.spotify.com/track/51oib6a2dRu2f6x8OMMphQ",
+      "durationMs": 289787
+    },
+    {
+      "name": "Next Time Around",
+      "artists": [
+        "Shaolin Cowboy"
+      ],
+      "album": "Next Time Around",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
+      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
+      "durationMs": 259347
+    },
+    {
+      "name": "What's Golden",
+      "artists": [
+        "Jurassic 5"
+      ],
+      "album": "Power In Numbers",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a99e0e8509401d186b6a56f1",
+      "url": "https://open.spotify.com/track/3ptikEjKbpbXvJtOosLMuH",
+      "durationMs": 188560
+    },
+    {
+      "name": "Die Mauer",
+      "artists": [
+        "Ebba Grön"
+      ],
+      "album": "Ebba Grön",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
+      "url": "https://open.spotify.com/track/524avnOQAmyULv2CjQAmrn",
+      "durationMs": 244573
+    },
+    {
+      "name": "Wake Me Up",
+      "artists": [
+        "Gotts Street Park",
+        "Olive Jones"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
+      "durationMs": 183520
+    },
+    {
+      "name": "Introduction",
+      "artists": [
+        "Guru"
+      ],
+      "album": "Jazzmatazz Volume 1",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
+      "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
+      "durationMs": 80248
+    },
+    {
+      "name": "Du ska va president",
+      "artists": [
+        "Imperiet"
+      ],
+      "album": "Kickar (Singlar 1981 - 1987)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
+      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
+      "durationMs": 256760
+    },
+    {
+      "name": "La Vie en rose",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Portfolio",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
+      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
+      "durationMs": 448000
+    }
+  ],
   "featuredPlaylists": []
 }
