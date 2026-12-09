@@ -1,7 +1,127 @@
 {
-  "updatedAt": "2026-12-08T21:42:16.259Z",
+  "updatedAt": "2026-12-09T06:22:43.157Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
+  "recentlyPlayed": [
+    {
+      "name": "You've Got a Friend in Me",
+      "artists": [
+        "Jazzinuf",
+        "Disney",
+        "Disney Lofi"
+      ],
+      "album": "Lofi Minnie: Focus",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27328cd7497add5532bdf0c29b8",
+      "url": "https://open.spotify.com/track/4gmUlgnHHys4ci2gi2pAGb",
+      "durationMs": 136801,
+      "playedAt": "2026-12-09T04:48:13.700Z"
+    },
+    {
+      "name": "good daze",
+      "artists": [
+        "Jazzinuf",
+        "Shanin Blake",
+        "Etymology Records"
+      ],
+      "album": "good daze",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273db58ac652c623d751e0bb065",
+      "url": "https://open.spotify.com/track/2sAPkJ75cAkG1ZPREsdnob",
+      "durationMs": 153780,
+      "playedAt": "2026-12-09T04:31:17.695Z"
+    },
+    {
+      "name": "Winter Seoul (Orchestral Version)",
+      "artists": [
+        "Jazzinuf",
+        "Hippo Dreams",
+        "Julia Henderson"
+      ],
+      "album": "Winter Seoul",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27338c8564dcef16eae2c45b51d",
+      "url": "https://open.spotify.com/track/6mdlBNh5wctRhW7FG02FgY",
+      "durationMs": 132441,
+      "playedAt": "2026-12-09T04:28:46.896Z"
+    },
+    {
+      "name": "Gymnopedie No.77",
+      "artists": [
+        "Jazzinuf",
+        "Oatmello"
+      ],
+      "album": "Sun Dance",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2739cc7887164d92d14358e3c9c",
+      "url": "https://open.spotify.com/track/0qyuaKKCafdMj8oUHKuARi",
+      "durationMs": 136615,
+      "playedAt": "2026-12-09T04:26:37.496Z"
+    },
+    {
+      "name": "Coffee and Cigarettes",
+      "artists": [
+        "Jazzinuf"
+      ],
+      "album": "Coffee and Cigarettes",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2739f64e23ad232b825630fdc2e",
+      "url": "https://open.spotify.com/track/6Lx02kkeK3GOfvUora5LBE",
+      "durationMs": 193384,
+      "playedAt": "2026-12-09T04:24:23.874Z"
+    },
+    {
+      "name": "Caffè Mocha",
+      "artists": [
+        "Jazzinuf"
+      ],
+      "album": "Dazzle",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273269dc240e2b69fcabd82d3b7",
+      "url": "https://open.spotify.com/track/1On4Zw5nSEJKpGIGSK8QYd",
+      "durationMs": 89361,
+      "playedAt": "2026-12-09T04:21:13.563Z"
+    },
+    {
+      "name": "Banana Coconut Pie",
+      "artists": [
+        "Jazzinuf"
+      ],
+      "album": "Banana Coconut Pie",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bc15dad14d596a6e42a8b5f0",
+      "url": "https://open.spotify.com/track/0wmyEg08lqajK5jMZZvcTi",
+      "durationMs": 132451,
+      "playedAt": "2026-12-09T04:19:47.195Z"
+    },
+    {
+      "name": "Mellow Minds",
+      "artists": [
+        "Jazzinuf",
+        "The Art of Doing Nothing"
+      ],
+      "album": "Mellow Minds",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737e7bdd6e317239439f2f3ddb",
+      "url": "https://open.spotify.com/track/3EtMchO6suPnMIaHj8hs8z",
+      "durationMs": 192169,
+      "playedAt": "2026-12-09T04:17:37.787Z"
+    },
+    {
+      "name": "Soul Mates",
+      "artists": [
+        "Jazzinuf",
+        "Etymology Records"
+      ],
+      "album": "Soul Mates",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736d61a0286817cd75d35eb67e",
+      "url": "https://open.spotify.com/track/7pFRhCj70NUNZG4xMDEQj8",
+      "durationMs": 96343,
+      "playedAt": "2026-12-09T04:14:28.587Z"
+    },
+    {
+      "name": "We Be That Feat. Halo",
+      "artists": [
+        "Kooley High"
+      ],
+      "album": "The Summer Sessions EP",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735d63e28592dc64e829568619",
+      "url": "https://open.spotify.com/track/4iPYvFF3I5Lt6W7l7MryFO",
+      "durationMs": 281240,
+      "playedAt": "2026-12-09T04:09:42.596Z"
+    }
+  ],
   "topArtists": [],
   "topTracks": [],
   "featuredPlaylists": []
