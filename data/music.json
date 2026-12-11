@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-11T03:00:04.310Z",
+  "updatedAt": "2026-12-11T19:18:06.404Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "When The Clock Ticks - Feat. J. Sands",
+      "artists": [
+        "Jazz Liberatorz"
+      ],
+      "album": "Clin D'oeil",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731daec30c58d42acbcc24a1c5",
+      "url": "https://open.spotify.com/track/45SaO3LHZfHZFZbVyAHOCG",
+      "durationMs": 294360,
+      "playedAt": "2026-12-11T06:46:56.173Z"
+    },
     {
       "name": "For Your Love",
       "artists": [
@@ -115,153 +126,9 @@
       "url": "https://open.spotify.com/track/468gXtNQLKF38vJlXWySfV",
       "durationMs": 199480,
       "playedAt": "2026-12-10T01:38:48.322Z"
-    },
-    {
-      "name": "Love Is a Hurting Thing",
-      "artists": [
-        "Awon",
-        "Phoniks"
-      ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/1UP1T6SxF4f8BtKFx394Dm",
-      "durationMs": 181353,
-      "playedAt": "2026-12-10T01:35:28.920Z"
     }
   ],
-  "topArtists": [
-    {
-      "name": "Awon",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf0a2f6a6a6b0bd539dbe3341",
-      "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf",
-      "genres": []
-    },
-    {
-      "name": "Marvin Gaye",
-      "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
-      "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
-      "genres": []
-    },
-    {
-      "name": "Shaolin Cowboy",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb30171dbe9e6e4d5ee9ed6ce7",
-      "url": "https://open.spotify.com/artist/3SLV96o2Xa4oOZpSl5FwgD",
-      "genres": []
-    },
-    {
-      "name": "Jurassic 5",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb2b867caebf8d276cfed1a62d",
-      "url": "https://open.spotify.com/artist/6wFId9Jhuf9AKVzWboOj2B",
-      "genres": []
-    },
-    {
-      "name": "berlioz",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
-      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
-      "genres": []
-    },
-    {
-      "name": "Quincy Jones",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebe79e47fbc540635fd5e18e4d",
-      "url": "https://open.spotify.com/artist/3rxIQc9kWT6Ueg4BhnOwRK",
-      "genres": []
-    },
-    {
-      "name": "The Offline",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebe28d126e6a987488d1fcca63",
-      "url": "https://open.spotify.com/artist/6hk187bUA8NzTX9NFGppv9",
-      "genres": []
-    },
-    {
-      "name": "Ebba Grön",
-      "imageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
-      "url": "https://open.spotify.com/artist/2gvwV7CcpLmKyaE0fiSKI9",
-      "genres": []
-    }
-  ],
-  "topTracks": [
-    {
-      "name": "Réveiller (feat. manon)",
-      "artists": [
-        "Shaolin Cowboy",
-        "manon"
-      ],
-      "album": "Réveiller (feat. manon)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273edb1f6dcd264e388165841c5",
-      "url": "https://open.spotify.com/track/51oib6a2dRu2f6x8OMMphQ",
-      "durationMs": 289787
-    },
-    {
-      "name": "Next Time Around",
-      "artists": [
-        "Shaolin Cowboy"
-      ],
-      "album": "Next Time Around",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
-      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
-      "durationMs": 259347
-    },
-    {
-      "name": "What's Golden",
-      "artists": [
-        "Jurassic 5"
-      ],
-      "album": "Power In Numbers",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a99e0e8509401d186b6a56f1",
-      "url": "https://open.spotify.com/track/3ptikEjKbpbXvJtOosLMuH",
-      "durationMs": 188560
-    },
-    {
-      "name": "Die Mauer",
-      "artists": [
-        "Ebba Grön"
-      ],
-      "album": "Ebba Grön",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
-      "url": "https://open.spotify.com/track/524avnOQAmyULv2CjQAmrn",
-      "durationMs": 244573
-    },
-    {
-      "name": "Wake Me Up",
-      "artists": [
-        "Gotts Street Park",
-        "Olive Jones"
-      ],
-      "album": "Somewhere Between",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
-      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
-      "durationMs": 183520
-    },
-    {
-      "name": "Introduction",
-      "artists": [
-        "Guru"
-      ],
-      "album": "Jazzmatazz Volume 1",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
-      "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
-      "durationMs": 80248
-    },
-    {
-      "name": "Du ska va president",
-      "artists": [
-        "Imperiet"
-      ],
-      "album": "Kickar (Singlar 1981 - 1987)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
-      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
-      "durationMs": 256760
-    },
-    {
-      "name": "La Vie en rose",
-      "artists": [
-        "Grace Jones"
-      ],
-      "album": "Portfolio",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
-      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
-      "durationMs": 448000
-    }
-  ],
+  "topArtists": [],
+  "topTracks": [],
   "featuredPlaylists": []
 }
