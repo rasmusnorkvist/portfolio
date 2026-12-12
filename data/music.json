@@ -1,134 +1,256 @@
 {
-  "updatedAt": "2026-12-11T19:18:06.404Z",
+  "updatedAt": "2026-12-12T10:13:29.826Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "When The Clock Ticks - Feat. J. Sands",
+      "name": "My Life",
       "artists": [
-        "Jazz Liberatorz"
+        "Billy Joel"
       ],
-      "album": "Clin D'oeil",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731daec30c58d42acbcc24a1c5",
-      "url": "https://open.spotify.com/track/45SaO3LHZfHZFZbVyAHOCG",
-      "durationMs": 294360,
-      "playedAt": "2026-12-11T06:46:56.173Z"
+      "album": "52nd Street",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738ccac298c81dd975fd266e82",
+      "url": "https://open.spotify.com/track/4ZoBC5MhSEzuknIgAkBaoT",
+      "durationMs": 285009,
+      "playedAt": "2026-12-12T09:52:37.296Z"
     },
     {
-      "name": "For Your Love",
+      "name": "On The Grind",
       "artists": [
-        "Awon",
-        "Phoniks"
+        "Supersci",
+        "Chords"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/0PJ67gv20O3rZRCKEJ9oQe",
-      "durationMs": 163214,
-      "playedAt": "2026-12-10T02:11:02.897Z"
+      "album": "Pinetrees On The Pavement",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
+      "url": "https://open.spotify.com/track/1LZ56yhDe3Jf1WJ75mzjGv",
+      "durationMs": 305720,
+      "playedAt": "2026-12-12T09:47:23.696Z"
     },
     {
-      "name": "Your Reactions",
+      "name": "On The Grind",
       "artists": [
-        "Awon",
-        "Phoniks"
+        "Supersci",
+        "Chords"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/2iah2hxFRRpex5WWlr6vcb",
-      "durationMs": 214588,
-      "playedAt": "2026-12-10T02:08:19.625Z"
+      "album": "Pinetrees On The Pavement",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
+      "url": "https://open.spotify.com/track/1LZ56yhDe3Jf1WJ75mzjGv",
+      "durationMs": 305720,
+      "playedAt": "2026-12-12T09:46:06.393Z"
     },
     {
-      "name": "Reality",
+      "name": "On The Grind",
       "artists": [
-        "Awon",
-        "Phoniks"
+        "Supersci",
+        "Chords"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/4ilb6enwiKHxpAT7p3cq5W",
-      "durationMs": 146823,
-      "playedAt": "2026-12-10T02:04:45.085Z"
+      "album": "Pinetrees On The Pavement",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
+      "url": "https://open.spotify.com/track/1LZ56yhDe3Jf1WJ75mzjGv",
+      "durationMs": 305720,
+      "playedAt": "2026-12-12T09:07:09.860Z"
     },
     {
-      "name": "How I Feel",
+      "name": "Get!",
       "artists": [
-        "Awon",
-        "Phoniks",
-        "DJ Fellbaum"
+        "Supersci",
+        "Remedeeh"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/62fddSET1hhC3mYbLLYi5T",
-      "durationMs": 170232,
-      "playedAt": "2026-12-10T01:56:14.712Z"
+      "album": "Pinetrees On The Pavement",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
+      "url": "https://open.spotify.com/track/53DBPshpD9IVoBxS81tJCv",
+      "durationMs": 277466,
+      "playedAt": "2026-12-12T09:02:45.184Z"
     },
     {
-      "name": "Crime Stories",
+      "name": "Brandy (You're a Fine Girl)",
       "artists": [
-        "Awon",
-        "Phoniks"
+        "Looking Glass"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/7epDhGJAZ3KzHnxJP8QtLW",
-      "durationMs": 196129,
-      "playedAt": "2026-12-10T01:53:24.210Z"
+      "album": "Looking Glass",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737d12d6d8dcffd1594123b3bd",
+      "url": "https://open.spotify.com/track/2BY7ALEWdloFHgQZG6VMLA",
+      "durationMs": 189044,
+      "playedAt": "2026-12-12T08:58:10.705Z"
     },
     {
-      "name": "Time Continuom",
+      "name": "Once in a Lifetime - 2005 Remaster",
       "artists": [
-        "Awon",
-        "Phoniks",
-        "DJ Fellbaum"
+        "Talking Heads"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/2uRsJugsnISrFZBJ2iii2X",
-      "durationMs": 200792,
-      "playedAt": "2026-12-10T01:50:08.111Z"
+      "album": "Remain in Light (Deluxe Version)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
+      "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
+      "durationMs": 259906,
+      "playedAt": "2026-12-12T08:55:04.701Z"
     },
     {
-      "name": "The Rain",
+      "name": "Happy Hawaii",
       "artists": [
-        "Awon",
-        "Phoniks",
-        "Tiff the Gift"
+        "ABBA"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/1aI71C2hn6RGLhNPpD2Gew",
-      "durationMs": 163636,
-      "playedAt": "2026-12-10T01:46:47.310Z"
+      "album": "Arrival",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
+      "url": "https://open.spotify.com/track/1S2B1KJWZyPVu0dKWcG94f",
+      "durationMs": 265760,
+      "playedAt": "2026-12-12T08:50:47.783Z"
     },
     {
-      "name": "Mad Lethal",
+      "name": "Good Time",
       "artists": [
-        "Awon",
-        "Phoniks",
-        "Ill Conscious",
-        "Hex One"
+        "Alan Jackson"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/0WBG8ELaWAbgVsa65FApX1",
-      "durationMs": 212093,
-      "playedAt": "2026-12-10T01:44:00.499Z"
+      "album": "Good Time",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c104770e832abae0fee95ac3",
+      "url": "https://open.spotify.com/track/6lyKOW0FNW6aAZdKVgoM8m",
+      "durationMs": 306773,
+      "playedAt": "2026-12-12T08:46:25.107Z"
     },
     {
-      "name": "Blue Rose 2",
+      "name": "Du ska va president",
       "artists": [
-        "Awon",
-        "Phoniks",
-        "Tiff the Gift"
+        "Imperiet"
       ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/468gXtNQLKF38vJlXWySfV",
-      "durationMs": 199480,
-      "playedAt": "2026-12-10T01:38:48.322Z"
+      "album": "Kickar (Singlar 1981 - 1987)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
+      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
+      "durationMs": 256760,
+      "playedAt": "2026-12-12T08:41:21.328Z"
     }
   ],
-  "topArtists": [],
-  "topTracks": [],
+  "topArtists": [
+    {
+      "name": "Awon",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf0a2f6a6a6b0bd539dbe3341",
+      "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf",
+      "genres": []
+    },
+    {
+      "name": "Marvin Gaye",
+      "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
+      "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
+      "genres": []
+    },
+    {
+      "name": "Shaolin Cowboy",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb30171dbe9e6e4d5ee9ed6ce7",
+      "url": "https://open.spotify.com/artist/3SLV96o2Xa4oOZpSl5FwgD",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
+      "genres": []
+    },
+    {
+      "name": "The Offline",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebe28d126e6a987488d1fcca63",
+      "url": "https://open.spotify.com/artist/6hk187bUA8NzTX9NFGppv9",
+      "genres": []
+    },
+    {
+      "name": "Ebba Grön",
+      "imageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
+      "url": "https://open.spotify.com/artist/2gvwV7CcpLmKyaE0fiSKI9",
+      "genres": []
+    },
+    {
+      "name": "Cornelis Vreeswijk",
+      "imageUrl": "https://i.scdn.co/image/84522a0702bd39bbd7979254852358b914337e17",
+      "url": "https://open.spotify.com/artist/5B38ZGYpd0msq1LKOyz2r9",
+      "genres": []
+    },
+    {
+      "name": "Labi Siffre",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
+      "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
+      "genres": []
+    }
+  ],
+  "topTracks": [
+    {
+      "name": "Réveiller (feat. manon)",
+      "artists": [
+        "Shaolin Cowboy",
+        "manon"
+      ],
+      "album": "Réveiller (feat. manon)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273edb1f6dcd264e388165841c5",
+      "url": "https://open.spotify.com/track/51oib6a2dRu2f6x8OMMphQ",
+      "durationMs": 289787
+    },
+    {
+      "name": "Die Mauer",
+      "artists": [
+        "Ebba Grön"
+      ],
+      "album": "Ebba Grön",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
+      "url": "https://open.spotify.com/track/524avnOQAmyULv2CjQAmrn",
+      "durationMs": 244573
+    },
+    {
+      "name": "Wake Me Up",
+      "artists": [
+        "Gotts Street Park",
+        "Olive Jones"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
+      "durationMs": 183520
+    },
+    {
+      "name": "Next Time Around",
+      "artists": [
+        "Shaolin Cowboy"
+      ],
+      "album": "Next Time Around",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
+      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
+      "durationMs": 259347
+    },
+    {
+      "name": "Introduction",
+      "artists": [
+        "Guru"
+      ],
+      "album": "Jazzmatazz Volume 1",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
+      "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
+      "durationMs": 80248
+    },
+    {
+      "name": "Du ska va president",
+      "artists": [
+        "Imperiet"
+      ],
+      "album": "Kickar (Singlar 1981 - 1987)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
+      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
+      "durationMs": 256760
+    },
+    {
+      "name": "La Vie en rose",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Portfolio",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
+      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
+      "durationMs": 448000
+    },
+    {
+      "name": "deep in it",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "deep in it",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
+      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
+      "durationMs": 154862
+    }
+  ],
   "featuredPlaylists": []
 }
