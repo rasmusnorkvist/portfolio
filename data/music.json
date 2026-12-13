@@ -1,120 +1,121 @@
 {
-  "updatedAt": "2026-12-12T10:13:29.826Z",
+  "updatedAt": "2026-12-13T02:09:00.217Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "My Life",
+      "name": "The Shape I'm Takin'",
       "artists": [
-        "Billy Joel"
+        "Red Hot Chili Peppers"
       ],
-      "album": "52nd Street",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738ccac298c81dd975fd266e82",
-      "url": "https://open.spotify.com/track/4ZoBC5MhSEzuknIgAkBaoT",
-      "durationMs": 285009,
-      "playedAt": "2026-12-12T09:52:37.296Z"
+      "album": "The Shape I'm Takin'",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27320888206011c2f277b4d393c",
+      "url": "https://open.spotify.com/track/4UEMZFRrxVUkuMVaHhWoKQ",
+      "durationMs": 215365,
+      "playedAt": "2026-12-12T17:47:01.153Z"
     },
     {
-      "name": "On The Grind",
+      "name": "Under the Bridge",
       "artists": [
-        "Supersci",
-        "Chords"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Pinetrees On The Pavement",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
-      "url": "https://open.spotify.com/track/1LZ56yhDe3Jf1WJ75mzjGv",
-      "durationMs": 305720,
-      "playedAt": "2026-12-12T09:47:23.696Z"
+      "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70",
+      "url": "https://open.spotify.com/track/3d9DChrdc6BOeFsbrZ3Is0",
+      "durationMs": 264306,
+      "playedAt": "2026-12-12T17:34:25.724Z"
     },
     {
-      "name": "On The Grind",
+      "name": "Universally Speaking",
       "artists": [
-        "Supersci",
-        "Chords"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Pinetrees On The Pavement",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
-      "url": "https://open.spotify.com/track/1LZ56yhDe3Jf1WJ75mzjGv",
-      "durationMs": 305720,
-      "playedAt": "2026-12-12T09:46:06.393Z"
+      "album": "By the Way (Deluxe Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4",
+      "url": "https://open.spotify.com/track/39badcyKTjOtBvv4aywpfs",
+      "durationMs": 256959,
+      "playedAt": "2026-12-12T17:30:04.371Z"
     },
     {
-      "name": "On The Grind",
+      "name": "Staten & kapitalet",
       "artists": [
-        "Supersci",
-        "Chords"
+        "Ebba Grön"
       ],
-      "album": "Pinetrees On The Pavement",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
-      "url": "https://open.spotify.com/track/1LZ56yhDe3Jf1WJ75mzjGv",
-      "durationMs": 305720,
-      "playedAt": "2026-12-12T09:07:09.860Z"
+      "album": "Ebba Grön 1978 - 1982",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c12767a5b413c794d2c5a569",
+      "url": "https://open.spotify.com/track/4bofKUmzk2mYjUlsL3NVeF",
+      "durationMs": 326400,
+      "playedAt": "2026-12-12T17:20:45.402Z"
     },
     {
-      "name": "Get!",
+      "name": "Kids In America - 2020 Remaster",
       "artists": [
-        "Supersci",
-        "Remedeeh"
+        "Kim Wilde"
       ],
-      "album": "Pinetrees On The Pavement",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a8729fbc083cd2b468a0702c",
-      "url": "https://open.spotify.com/track/53DBPshpD9IVoBxS81tJCv",
-      "durationMs": 277466,
-      "playedAt": "2026-12-12T09:02:45.184Z"
+      "album": "Kim Wilde (2020 Expanded & Remastered Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bf469b3b3c6da22ee4ec89b4",
+      "url": "https://open.spotify.com/track/3icoX2tJfZd3UVWjPE9Bui",
+      "durationMs": 206997,
+      "playedAt": "2026-12-12T17:11:58.640Z"
     },
     {
-      "name": "Brandy (You're a Fine Girl)",
+      "name": "Kids In America - 2020 Remaster",
       "artists": [
-        "Looking Glass"
+        "Kim Wilde"
       ],
-      "album": "Looking Glass",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737d12d6d8dcffd1594123b3bd",
-      "url": "https://open.spotify.com/track/2BY7ALEWdloFHgQZG6VMLA",
-      "durationMs": 189044,
-      "playedAt": "2026-12-12T08:58:10.705Z"
+      "album": "Kim Wilde (2020 Expanded & Remastered Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bf469b3b3c6da22ee4ec89b4",
+      "url": "https://open.spotify.com/track/3icoX2tJfZd3UVWjPE9Bui",
+      "durationMs": 206997,
+      "playedAt": "2026-12-12T17:08:48.566Z"
     },
     {
-      "name": "Once in a Lifetime - 2005 Remaster",
+      "name": "God Gave Me Feet For Dancing (feat. Yazmin Lacey)",
       "artists": [
-        "Talking Heads"
+        "Ezra Collective",
+        "Yazmin Lacey"
       ],
-      "album": "Remain in Light (Deluxe Version)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
-      "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k",
-      "durationMs": 259906,
-      "playedAt": "2026-12-12T08:55:04.701Z"
+      "album": "Dance, No One's Watching",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e8e913bf1a4776a5fe27ce28",
+      "url": "https://open.spotify.com/track/2mxQ3VWWk47YCo9RB2fkOk",
+      "durationMs": 239306,
+      "playedAt": "2026-12-12T13:54:33.497Z"
     },
     {
-      "name": "Happy Hawaii",
+      "name": "Children Of The Internet - Ezra Collective Remix",
       "artists": [
-        "ABBA"
+        "Future Utopia",
+        "Ezra Collective",
+        "Dave",
+        "Es Devlin"
       ],
-      "album": "Arrival",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0",
-      "url": "https://open.spotify.com/track/1S2B1KJWZyPVu0dKWcG94f",
-      "durationMs": 265760,
-      "playedAt": "2026-12-12T08:50:47.783Z"
+      "album": "Children Of The Internet (Remixes)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27352b047b3959d8a80fb52ad5c",
+      "url": "https://open.spotify.com/track/0gSLaX91J2Cs9cWXqsRc4X",
+      "durationMs": 353346,
+      "playedAt": "2026-12-12T13:50:37.207Z"
     },
     {
-      "name": "Good Time",
+      "name": "nyc in 1940",
       "artists": [
-        "Alan Jackson"
+        "berlioz",
+        "Ted Jasper"
       ],
-      "album": "Good Time",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c104770e832abae0fee95ac3",
-      "url": "https://open.spotify.com/track/6lyKOW0FNW6aAZdKVgoM8m",
-      "durationMs": 306773,
-      "playedAt": "2026-12-12T08:46:25.107Z"
+      "album": "nyc in 1940",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
+      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
+      "durationMs": 156611,
+      "playedAt": "2026-12-12T13:44:46.817Z"
     },
     {
-      "name": "Du ska va president",
+      "name": "The Tears of a Clown",
       "artists": [
-        "Imperiet"
+        "The English Beat"
       ],
-      "album": "Kickar (Singlar 1981 - 1987)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
-      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
-      "durationMs": 256760,
-      "playedAt": "2026-12-12T08:41:21.328Z"
+      "album": "The Tears of a Clown",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273fdda77384e480cd500ccd4c2",
+      "url": "https://open.spotify.com/track/3M2mTLjRXRW8dE7j3KTaUv",
+      "durationMs": 160026,
+      "playedAt": "2026-12-12T13:42:13.218Z"
     }
   ],
   "topArtists": [
@@ -125,21 +126,15 @@
       "genres": []
     },
     {
-      "name": "Marvin Gaye",
-      "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
-      "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
       "genres": []
     },
     {
       "name": "Shaolin Cowboy",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb30171dbe9e6e4d5ee9ed6ce7",
       "url": "https://open.spotify.com/artist/3SLV96o2Xa4oOZpSl5FwgD",
-      "genres": []
-    },
-    {
-      "name": "berlioz",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
-      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
       "genres": []
     },
     {
@@ -155,15 +150,21 @@
       "genres": []
     },
     {
-      "name": "Cornelis Vreeswijk",
-      "imageUrl": "https://i.scdn.co/image/84522a0702bd39bbd7979254852358b914337e17",
-      "url": "https://open.spotify.com/artist/5B38ZGYpd0msq1LKOyz2r9",
+      "name": "Gotts Street Park",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
+      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
       "genres": []
     },
     {
-      "name": "Labi Siffre",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
-      "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
+      "name": "Marvin Gaye",
+      "imageUrl": "https://i.scdn.co/image/cf79bd3e5c787e2ec152eeb1ea5538b0d4cf1434",
+      "url": "https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA",
+      "genres": []
+    },
+    {
+      "name": "Cornelis Vreeswijk",
+      "imageUrl": "https://i.scdn.co/image/84522a0702bd39bbd7979254852358b914337e17",
+      "url": "https://open.spotify.com/artist/5B38ZGYpd0msq1LKOyz2r9",
       "genres": []
     }
   ],
@@ -178,6 +179,16 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273edb1f6dcd264e388165841c5",
       "url": "https://open.spotify.com/track/51oib6a2dRu2f6x8OMMphQ",
       "durationMs": 289787
+    },
+    {
+      "name": "Staten & kapitalet",
+      "artists": [
+        "Ebba Grön"
+      ],
+      "album": "Ebba Grön 1978 - 1982",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c12767a5b413c794d2c5a569",
+      "url": "https://open.spotify.com/track/4bofKUmzk2mYjUlsL3NVeF",
+      "durationMs": 326400
     },
     {
       "name": "Die Mauer",
@@ -201,16 +212,6 @@
       "durationMs": 183520
     },
     {
-      "name": "Next Time Around",
-      "artists": [
-        "Shaolin Cowboy"
-      ],
-      "album": "Next Time Around",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738d157eaed085be789e714d33",
-      "url": "https://open.spotify.com/track/2VeoV7wwPojjCmwyvQL6wF",
-      "durationMs": 259347
-    },
-    {
       "name": "Introduction",
       "artists": [
         "Guru"
@@ -219,16 +220,6 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
       "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
       "durationMs": 80248
-    },
-    {
-      "name": "Du ska va president",
-      "artists": [
-        "Imperiet"
-      ],
-      "album": "Kickar (Singlar 1981 - 1987)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
-      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
-      "durationMs": 256760
     },
     {
       "name": "La Vie en rose",
@@ -250,6 +241,17 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
       "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
       "durationMs": 154862
+    },
+    {
+      "name": "Actual Proof",
+      "artists": [
+        "Awon",
+        "Phoniks"
+      ],
+      "album": "The Actual Proof",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
+      "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
+      "durationMs": 182724
     }
   ],
   "featuredPlaylists": []
