@@ -1,7 +1,121 @@
 {
-  "updatedAt": "2026-12-14T06:37:01.258Z",
+  "updatedAt": "2026-12-15T03:08:19.368Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
+  "recentlyPlayed": [
+    {
+      "name": "Buddhist Porn",
+      "artists": [
+        "Napoleon Da Legend",
+        "Amerigo Gazaway",
+        "La Bruja"
+      ],
+      "album": "The World Changed",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733e1ea7df91e16995bef99ce0",
+      "url": "https://open.spotify.com/track/40FwWRzuiDIjv6SnYmaUHc",
+      "durationMs": 233967,
+      "playedAt": "2026-12-14T10:04:41.983Z"
+    },
+    {
+      "name": "Där palmerna bor",
+      "artists": [
+        "Medina"
+      ],
+      "album": "Hayat",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2732a73b3592817536ffa7217c9",
+      "url": "https://open.spotify.com/track/5hsZ6loP0rseyjleWs0cZ1",
+      "durationMs": 225226,
+      "playedAt": "2026-12-14T10:00:51.020Z"
+    },
+    {
+      "name": "Fly Like An Eagle",
+      "artists": [
+        "Steve Miller Band"
+      ],
+      "album": "Fly Like An Eagle",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2732fc23e78e87d793054bba090",
+      "url": "https://open.spotify.com/track/3e0FzZjTXOUtiJGSClOBrI",
+      "durationMs": 282693,
+      "playedAt": "2026-12-14T09:57:08.882Z"
+    },
+    {
+      "name": "We Don't Believe You - Mailbox Message Rework",
+      "artists": [
+        "High John",
+        "Awon"
+      ],
+      "album": "We Don't Believe You (Mailbox Message Rework)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27381fbd88297aa0ca7d4663076",
+      "url": "https://open.spotify.com/track/51ReEcmdWz2wSOUlIIvKdm",
+      "durationMs": 162857,
+      "playedAt": "2026-12-14T08:44:17.438Z"
+    },
+    {
+      "name": "Det läcker",
+      "artists": [
+        "Dina Ögon"
+      ],
+      "album": "Det läcker",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731f7dbff7e2e5dfb8b1b10869",
+      "url": "https://open.spotify.com/track/6GffMzseDk8LgpRNFW9Hca",
+      "durationMs": 259646,
+      "playedAt": "2026-12-14T08:41:37.644Z"
+    },
+    {
+      "name": "Cosmic Girl - Remastered 2013",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "album": "Travelling Without Moving (Remastered)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
+      "durationMs": 244146,
+      "playedAt": "2026-12-14T08:37:21.013Z"
+    },
+    {
+      "name": "Cosmic Girl - Remastered 2013",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "album": "Travelling Without Moving (Remastered)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
+      "durationMs": 244146,
+      "playedAt": "2026-12-14T05:30:19.977Z"
+    },
+    {
+      "name": "Waiting On the World to Change",
+      "artists": [
+        "John Mayer"
+      ],
+      "album": "Continuum",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ac9fea717d5b78e73cbd89f6",
+      "url": "https://open.spotify.com/track/5imShWWzwqfAJ9gXFpGAQh",
+      "durationMs": 200666,
+      "playedAt": "2026-12-13T15:03:08.252Z"
+    },
+    {
+      "name": "Trick Me",
+      "artists": [
+        "Kelis"
+      ],
+      "album": "Tasty",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f15a5df5eeed858907cee229",
+      "url": "https://open.spotify.com/track/6ERaJuSVPZmYvesOOQyRJO",
+      "durationMs": 206106,
+      "playedAt": "2026-12-13T14:59:50.550Z"
+    },
+    {
+      "name": "Stand By Me",
+      "artists": [
+        "Ben E. King"
+      ],
+      "album": "Don't Play That Song",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273492d1fbc99ce045b8dd63244",
+      "url": "https://open.spotify.com/track/7jmHyHMEqm9MJWiMAneF05",
+      "durationMs": 175493,
+      "playedAt": "2026-12-13T14:56:02.209Z"
+    }
+  ],
   "topArtists": [
     {
       "name": "Awon",
@@ -74,6 +188,16 @@
       "durationMs": 244573
     },
     {
+      "name": "Cosmic Girl - Remastered 2013",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "album": "Travelling Without Moving (Remastered)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
+      "durationMs": 244146
+    },
+    {
       "name": "Wake Me Up",
       "artists": [
         "Gotts Street Park",
@@ -125,16 +249,6 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
       "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
       "durationMs": 182724
-    },
-    {
-      "name": "Du ska va president",
-      "artists": [
-        "Imperiet"
-      ],
-      "album": "Kickar (Singlar 1981 - 1987)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2738f3b3f2bcc57f8c070e72ff4",
-      "url": "https://open.spotify.com/track/4Dmlg5FYyHRYipiIqXJ2fa",
-      "durationMs": 256760
     }
   ],
   "featuredPlaylists": []
