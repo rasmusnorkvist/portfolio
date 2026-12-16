@@ -1,129 +1,7 @@
 {
-  "updatedAt": "2026-12-16T10:55:16.873Z",
-  "nowPlaying": {
-    "name": "Hetsig dans kring granen",
-    "artists": [
-      "Lars Vegas Trio"
-    ],
-    "album": "Lars Christmas",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-    "url": "https://open.spotify.com/track/2HheVI6ZFN2lKj70UKHoqK",
-    "durationMs": 254733,
-    "isPlaying": true,
-    "progressMs": 55704
-  },
-  "recentlyPlayed": [
-    {
-      "name": "Hej tomtegubbar",
-      "artists": [
-        "Lars Vegas Trio"
-      ],
-      "album": "Lars Christmas",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-      "url": "https://open.spotify.com/track/2JtmQqIYJuRynylMUZNd26",
-      "durationMs": 26133,
-      "playedAt": "2026-12-16T10:54:21.107Z"
-    },
-    {
-      "name": "Glöggrecept",
-      "artists": [
-        "Lars Vegas Trio"
-      ],
-      "album": "Lars Christmas",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-      "url": "https://open.spotify.com/track/0pM2TjkUodcXMViclJAoXm",
-      "durationMs": 109000,
-      "playedAt": "2026-12-16T10:53:54.965Z"
-    },
-    {
-      "name": "Bjällerklang",
-      "artists": [
-        "Lars Vegas Trio"
-      ],
-      "album": "Lars Christmas",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-      "url": "https://open.spotify.com/track/5UJBtTdHXOSKm9GIWrv3o1",
-      "durationMs": 128199,
-      "playedAt": "2026-12-16T10:52:05.949Z"
-    },
-    {
-      "name": "Kalle och hans vänner",
-      "artists": [
-        "Lars Vegas Trio"
-      ],
-      "album": "Lars Christmas",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-      "url": "https://open.spotify.com/track/0i9gxjAL1ZmiLyY8PY5d3t",
-      "durationMs": 108600,
-      "playedAt": "2026-12-16T10:49:57.751Z"
-    },
-    {
-      "name": "Välkommen till skivan",
-      "artists": [
-        "Lars Vegas Trio"
-      ],
-      "album": "Lars Christmas",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-      "url": "https://open.spotify.com/track/4RYOL0JGsTgnrYPwvC918l",
-      "durationMs": 81906,
-      "playedAt": "2026-12-16T10:48:09.146Z"
-    },
-    {
-      "name": "Ritsch ratsch",
-      "artists": [
-        "Lars Vegas Trio"
-      ],
-      "album": "Lars Christmas",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-      "url": "https://open.spotify.com/track/1tRMPLRUmJwVjQ98I4Mjaj",
-      "durationMs": 62933,
-      "playedAt": "2026-12-16T10:46:47.244Z"
-    },
-    {
-      "name": "Penitentiary Philosophy",
-      "artists": [
-        "Erykah Badu"
-      ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
-      "durationMs": 369826,
-      "playedAt": "2026-12-16T09:52:13.122Z"
-    },
-    {
-      "name": "Reptilia",
-      "artists": [
-        "The Strokes"
-      ],
-      "album": "Room On Fire",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730f35726025e0f025da4c688f",
-      "url": "https://open.spotify.com/track/57Xjny5yNzAcsxnusKmAfA",
-      "durationMs": 219826,
-      "playedAt": "2026-12-16T08:25:08.294Z"
-    },
-    {
-      "name": "Reptilia",
-      "artists": [
-        "The Strokes"
-      ],
-      "album": "Room On Fire",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730f35726025e0f025da4c688f",
-      "url": "https://open.spotify.com/track/57Xjny5yNzAcsxnusKmAfA",
-      "durationMs": 219826,
-      "playedAt": "2026-12-15T10:48:28.143Z"
-    },
-    {
-      "name": "SpottieOttieDopaliscious",
-      "artists": [
-        "Outkast"
-      ],
-      "album": "Aquemini",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e2352cc20602d45e9a0e7617",
-      "url": "https://open.spotify.com/track/4GdB5M7GbwLZLouktYocFC",
-      "durationMs": 426859,
-      "playedAt": "2026-12-15T10:46:35.479Z"
-    }
-  ],
+  "updatedAt": "2026-12-16T20:07:56.686Z",
+  "nowPlaying": null,
+  "recentlyPlayed": [],
   "topArtists": [
     {
       "name": "Awon",
@@ -135,6 +13,12 @@
       "name": "berlioz",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
       "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
+      "genres": []
+    },
+    {
+      "name": "Lars Vegas Trio",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
+      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
       "genres": []
     },
     {
@@ -162,102 +46,12 @@
       "genres": []
     },
     {
-      "name": "Lars Vegas Trio",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
-      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
-      "genres": []
-    },
-    {
       "name": "Labi Siffre",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
       "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
       "genres": []
     }
   ],
-  "topTracks": [
-    {
-      "name": "Staten & kapitalet",
-      "artists": [
-        "Ebba Grön"
-      ],
-      "album": "Ebba Grön 1978 - 1982",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c12767a5b413c794d2c5a569",
-      "url": "https://open.spotify.com/track/4bofKUmzk2mYjUlsL3NVeF",
-      "durationMs": 326400
-    },
-    {
-      "name": "Die Mauer",
-      "artists": [
-        "Ebba Grön"
-      ],
-      "album": "Ebba Grön",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
-      "url": "https://open.spotify.com/track/524avnOQAmyULv2CjQAmrn",
-      "durationMs": 244573
-    },
-    {
-      "name": "Cosmic Girl - Remastered 2013",
-      "artists": [
-        "Jamiroquai"
-      ],
-      "album": "Travelling Without Moving (Remastered)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
-      "durationMs": 244146
-    },
-    {
-      "name": "Wake Me Up",
-      "artists": [
-        "Gotts Street Park",
-        "Olive Jones"
-      ],
-      "album": "Somewhere Between",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
-      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
-      "durationMs": 183520
-    },
-    {
-      "name": "Introduction",
-      "artists": [
-        "Guru"
-      ],
-      "album": "Jazzmatazz Volume 1",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
-      "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
-      "durationMs": 80248
-    },
-    {
-      "name": "La Vie en rose",
-      "artists": [
-        "Grace Jones"
-      ],
-      "album": "Portfolio",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
-      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
-      "durationMs": 448000
-    },
-    {
-      "name": "deep in it",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "deep in it",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
-      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
-      "durationMs": 154862
-    },
-    {
-      "name": "Actual Proof",
-      "artists": [
-        "Awon",
-        "Phoniks"
-      ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
-      "durationMs": 182724
-    }
-  ],
+  "topTracks": [],
   "featuredPlaylists": []
 }
