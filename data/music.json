@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:30:10.596Z",
+  "updatedAt": "2026-12-17T08:00:02.744Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
@@ -163,90 +163,6 @@
       "genres": []
     }
   ],
-  "topTracks": [
-    {
-      "name": "Cosmic Girl - Remastered 2013",
-      "artists": [
-        "Jamiroquai"
-      ],
-      "album": "Travelling Without Moving (Remastered)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
-      "durationMs": 244146
-    },
-    {
-      "name": "Wake Me Up",
-      "artists": [
-        "Gotts Street Park",
-        "Olive Jones"
-      ],
-      "album": "Somewhere Between",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
-      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
-      "durationMs": 183520
-    },
-    {
-      "name": "Introduction",
-      "artists": [
-        "Guru"
-      ],
-      "album": "Jazzmatazz Volume 1",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
-      "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
-      "durationMs": 80248
-    },
-    {
-      "name": "Penitentiary Philosophy",
-      "artists": [
-        "Erykah Badu"
-      ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
-      "durationMs": 369826
-    },
-    {
-      "name": "Staten & kapitalet",
-      "artists": [
-        "Ebba Grön"
-      ],
-      "album": "Ebba Grön 1978 - 1982",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c12767a5b413c794d2c5a569",
-      "url": "https://open.spotify.com/track/4bofKUmzk2mYjUlsL3NVeF",
-      "durationMs": 326400
-    },
-    {
-      "name": "La Vie en rose",
-      "artists": [
-        "Grace Jones"
-      ],
-      "album": "Portfolio",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
-      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
-      "durationMs": 448000
-    },
-    {
-      "name": "deep in it",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "deep in it",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
-      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
-      "durationMs": 154862
-    },
-    {
-      "name": "Actual Proof",
-      "artists": [
-        "Awon",
-        "Phoniks"
-      ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
-      "durationMs": 182724
-    }
-  ],
+  "topTracks": [],
   "featuredPlaylists": []
 }
