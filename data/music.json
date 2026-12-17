@@ -1,8 +1,169 @@
 {
-  "updatedAt": "2026-12-17T14:59:38.691Z",
+  "updatedAt": "2026-12-17T19:38:39.146Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
-  "topArtists": [],
+  "recentlyPlayed": [
+    {
+      "name": "Kiss Me On My Neck",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4m0s3qbEpDu5OMGu0emD1O",
+      "durationMs": 334933,
+      "playedAt": "2026-12-17T12:36:47.045Z"
+    },
+    {
+      "name": "Booty",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2wdzfO6ZLUt9T1uMTa4lga",
+      "durationMs": 244560,
+      "playedAt": "2026-12-17T12:31:12.046Z"
+    },
+    {
+      "name": "Hey Sugah - Interlude",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/0xgkQ67LbDWjL86nIHeXS3",
+      "durationMs": 51266,
+      "playedAt": "2026-12-17T12:27:07.491Z"
+    },
+    {
+      "name": "Cleva",
+      "artists": [
+        "Erykah Badu",
+        "Roy Ayers"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/1GoTvQP3JEeA8oh5I9b2xc",
+      "durationMs": 225800,
+      "playedAt": "2026-12-17T12:26:16.255Z"
+    },
+    {
+      "name": "...& On",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/7LJz6DZS1tIRB06bbYbAPi",
+      "durationMs": 214133,
+      "playedAt": "2026-12-17T12:22:30.455Z"
+    },
+    {
+      "name": "My Life",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
+      "durationMs": 239573,
+      "playedAt": "2026-12-17T12:18:56.366Z"
+    },
+    {
+      "name": "My Life",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
+      "durationMs": 239573,
+      "playedAt": "2026-12-16T23:51:50.747Z"
+    },
+    {
+      "name": "Didn't Cha Know",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/7pv80uUHfocFqfTytu1MVi",
+      "durationMs": 238733,
+      "playedAt": "2026-12-16T23:48:26.123Z"
+    },
+    {
+      "name": "Penitentiary Philosophy",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
+      "durationMs": 369826,
+      "playedAt": "2026-12-16T23:44:27.333Z"
+    },
+    {
+      "name": "Farbror Friscos julhälsning",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/0sT5oPuSXskWMPJpPkHKYL",
+      "durationMs": 25040,
+      "playedAt": "2026-12-16T16:39:36.541Z"
+    }
+  ],
+  "topArtists": [
+    {
+      "name": "Awon",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf0a2f6a6a6b0bd539dbe3341",
+      "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
+      "genres": []
+    },
+    {
+      "name": "Lars Vegas Trio",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
+      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
+      "genres": []
+    },
+    {
+      "name": "The Offline",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebe28d126e6a987488d1fcca63",
+      "url": "https://open.spotify.com/artist/6hk187bUA8NzTX9NFGppv9",
+      "genres": []
+    },
+    {
+      "name": "Gotts Street Park",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
+      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
+      "genres": []
+    },
+    {
+      "name": "Cornelis Vreeswijk",
+      "imageUrl": "https://i.scdn.co/image/84522a0702bd39bbd7979254852358b914337e17",
+      "url": "https://open.spotify.com/artist/5B38ZGYpd0msq1LKOyz2r9",
+      "genres": []
+    },
+    {
+      "name": "Labi Siffre",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
+      "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
+      "genres": []
+    },
+    {
+      "name": "Guru",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba52ca5ab39f130ff72647ebb",
+      "url": "https://open.spotify.com/artist/6xyaria4AcxjRuJZLkWvMW",
+      "genres": []
+    }
+  ],
   "topTracks": [
     {
       "name": "Cosmic Girl - Remastered 2013",
