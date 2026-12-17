@@ -1,7 +1,118 @@
 {
-  "updatedAt": "2026-12-16T20:07:56.686Z",
+  "updatedAt": "2026-12-17T01:30:10.596Z",
   "nowPlaying": null,
-  "recentlyPlayed": [],
+  "recentlyPlayed": [
+    {
+      "name": "Didn't Cha Know",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/7pv80uUHfocFqfTytu1MVi",
+      "durationMs": 238733,
+      "playedAt": "2026-12-16T23:48:26.123Z"
+    },
+    {
+      "name": "Penitentiary Philosophy",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
+      "durationMs": 369826,
+      "playedAt": "2026-12-16T23:44:27.333Z"
+    },
+    {
+      "name": "Farbror Friscos julhälsning",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/0sT5oPuSXskWMPJpPkHKYL",
+      "durationMs": 25040,
+      "playedAt": "2026-12-16T16:39:36.541Z"
+    },
+    {
+      "name": "Julafton",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/6idJ3w6kIt5UMEAIWo5JQh",
+      "durationMs": 98893,
+      "playedAt": "2026-12-16T16:39:08.752Z"
+    },
+    {
+      "name": "Julefriden sänker sig",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/5WOeggJqi8xQUjc5u9wzk0",
+      "durationMs": 116973,
+      "playedAt": "2026-12-16T11:19:25.251Z"
+    },
+    {
+      "name": "När får vi klapparna?",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/2j8U4uIrtbTEt8LSOENJLf",
+      "durationMs": 233800,
+      "playedAt": "2026-12-16T11:18:01.750Z"
+    },
+    {
+      "name": "Julklappsrim",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/6eGVmc8IK0hNhZnSVI73cj",
+      "durationMs": 127600,
+      "playedAt": "2026-12-16T11:14:07.945Z"
+    },
+    {
+      "name": "Tre pepparkaksgubbar",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/7t9v9RjxmXTqnmXPl35jJK",
+      "durationMs": 144800,
+      "playedAt": "2026-12-16T11:12:00.348Z"
+    },
+    {
+      "name": "Skoterljud",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/4TBvRk9CMI0HvTqmt8ioHJ",
+      "durationMs": 172933,
+      "playedAt": "2026-12-16T11:09:35.551Z"
+    },
+    {
+      "name": "Sjömansjul På Hawaii",
+      "artists": [
+        "Lars Vegas Trio"
+      ],
+      "album": "Lars Christmas",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
+      "url": "https://open.spotify.com/track/4jgeaEu1NWMpqq84rhc43g",
+      "durationMs": 235666,
+      "playedAt": "2026-12-16T11:06:42.571Z"
+    }
+  ],
   "topArtists": [
     {
       "name": "Awon",
@@ -28,9 +139,9 @@
       "genres": []
     },
     {
-      "name": "Ebba Grön",
-      "imageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
-      "url": "https://open.spotify.com/artist/2gvwV7CcpLmKyaE0fiSKI9",
+      "name": "Gotts Street Park",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
+      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
       "genres": []
     },
     {
@@ -40,9 +151,9 @@
       "genres": []
     },
     {
-      "name": "Gotts Street Park",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbe1cb95c7d1d2420acfd71fe",
-      "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y",
+      "name": "Ebba Grön",
+      "imageUrl": "https://i.scdn.co/image/ab67616d0000b273c00a4450e00bf38c32c686dd",
+      "url": "https://open.spotify.com/artist/2gvwV7CcpLmKyaE0fiSKI9",
       "genres": []
     },
     {
@@ -52,6 +163,90 @@
       "genres": []
     }
   ],
-  "topTracks": [],
+  "topTracks": [
+    {
+      "name": "Cosmic Girl - Remastered 2013",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "album": "Travelling Without Moving (Remastered)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
+      "durationMs": 244146
+    },
+    {
+      "name": "Wake Me Up",
+      "artists": [
+        "Gotts Street Park",
+        "Olive Jones"
+      ],
+      "album": "Somewhere Between",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+      "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ",
+      "durationMs": 183520
+    },
+    {
+      "name": "Introduction",
+      "artists": [
+        "Guru"
+      ],
+      "album": "Jazzmatazz Volume 1",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
+      "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
+      "durationMs": 80248
+    },
+    {
+      "name": "Penitentiary Philosophy",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
+      "durationMs": 369826
+    },
+    {
+      "name": "Staten & kapitalet",
+      "artists": [
+        "Ebba Grön"
+      ],
+      "album": "Ebba Grön 1978 - 1982",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c12767a5b413c794d2c5a569",
+      "url": "https://open.spotify.com/track/4bofKUmzk2mYjUlsL3NVeF",
+      "durationMs": 326400
+    },
+    {
+      "name": "La Vie en rose",
+      "artists": [
+        "Grace Jones"
+      ],
+      "album": "Portfolio",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
+      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
+      "durationMs": 448000
+    },
+    {
+      "name": "deep in it",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "deep in it",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
+      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
+      "durationMs": 154862
+    },
+    {
+      "name": "Actual Proof",
+      "artists": [
+        "Awon",
+        "Phoniks"
+      ],
+      "album": "The Actual Proof",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
+      "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
+      "durationMs": 182724
+    }
+  ],
   "featuredPlaylists": []
 }
