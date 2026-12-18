@@ -1,117 +1,125 @@
 {
-  "updatedAt": "2026-12-18T09:06:38.466Z",
+  "updatedAt": "2026-12-18T15:53:20.036Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "Kiss Me On My Neck",
+      "name": "Sexy Mama - Live",
       "artists": [
-        "Erykah Badu"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/4m0s3qbEpDu5OMGu0emD1O",
-      "durationMs": 334933,
-      "playedAt": "2026-12-17T12:36:47.045Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/3QCWqj4YseCprX0kEvo5c1",
+      "durationMs": 362776,
+      "playedAt": "2026-12-18T13:57:46.451Z"
     },
     {
-      "name": "Booty",
+      "name": "Sunday - Live",
       "artists": [
-        "Erykah Badu"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/2wdzfO6ZLUt9T1uMTa4lga",
-      "durationMs": 244560,
-      "playedAt": "2026-12-17T12:31:12.046Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/2MwXRhpyzJF4arnAI6bgLa",
+      "durationMs": 126551,
+      "playedAt": "2026-12-18T13:51:43.641Z"
     },
     {
-      "name": "Hey Sugah - Interlude",
+      "name": "Love On A Two Way Street - Live",
       "artists": [
-        "Erykah Badu"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/0xgkQ67LbDWjL86nIHeXS3",
-      "durationMs": 51266,
-      "playedAt": "2026-12-17T12:27:07.491Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/1dZQXLbCGVjkKJXvcJ8CYX",
+      "durationMs": 242299,
+      "playedAt": "2026-12-18T13:49:37.079Z"
     },
     {
-      "name": "Cleva",
+      "name": "Didn't I (Blow Your Mind This Time) - Live",
       "artists": [
-        "Erykah Badu",
-        "Roy Ayers"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/1GoTvQP3JEeA8oh5I9b2xc",
-      "durationMs": 225800,
-      "playedAt": "2026-12-17T12:26:16.255Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/16j7HCuLwp0zOnjoPaQjyJ",
+      "durationMs": 333597,
+      "playedAt": "2026-12-18T13:45:34.777Z"
     },
     {
-      "name": "...& On",
+      "name": "Just My Imagination - Live",
       "artists": [
-        "Erykah Badu"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/7LJz6DZS1tIRB06bbYbAPi",
-      "durationMs": 214133,
-      "playedAt": "2026-12-17T12:22:30.455Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/5hxq2wCFTyJXydywcjxwgM",
+      "durationMs": 326779,
+      "playedAt": "2026-12-18T13:40:01.236Z"
     },
     {
-      "name": "My Life",
+      "name": "My Girl - Live",
       "artists": [
-        "Erykah Badu"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
-      "durationMs": 239573,
-      "playedAt": "2026-12-17T12:18:56.366Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/4dQALx6SrbgW8kJVYPysBu",
+      "durationMs": 202933,
+      "playedAt": "2026-12-18T13:34:34.447Z"
     },
     {
-      "name": "My Life",
+      "name": "La-La Means I Love You - Live",
       "artists": [
-        "Erykah Badu"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
-      "durationMs": 239573,
-      "playedAt": "2026-12-16T23:51:50.747Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/0ObbcJs2ai53V8g3TPbxS1",
+      "durationMs": 390283,
+      "playedAt": "2026-12-18T13:31:11.534Z"
     },
     {
-      "name": "Didn't Cha Know",
+      "name": "Intro MC for The Delfonics Concert - Live",
       "artists": [
-        "Erykah Badu"
+        "The Delfonics",
+        "Ray, Goodman & Brown"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/7pv80uUHfocFqfTytu1MVi",
-      "durationMs": 238733,
-      "playedAt": "2026-12-16T23:48:26.123Z"
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/5Azq2UGW0k6Y7DhkdY4YNT",
+      "durationMs": 98469,
+      "playedAt": "2026-12-18T13:24:41.241Z"
     },
     {
-      "name": "Penitentiary Philosophy",
+      "name": "Back in the Days (Skit)",
       "artists": [
-        "Erykah Badu"
+        "MF DOOM"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
-      "durationMs": 369826,
-      "playedAt": "2026-12-16T23:44:27.333Z"
+      "album": "Operation: Doomsday (Complete)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
+      "url": "https://open.spotify.com/track/6rhWk1Lkif0NCyDG64eMgC",
+      "durationMs": 45306,
+      "playedAt": "2026-12-18T13:21:06.640Z"
     },
     {
-      "name": "Farbror Friscos julhälsning",
+      "name": "The Finest",
       "artists": [
-        "Lars Vegas Trio"
+        "MF DOOM",
+        "Tommy Gunn"
       ],
-      "album": "Lars Christmas",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c8e225f13aac611a6c83678f",
-      "url": "https://open.spotify.com/track/0sT5oPuSXskWMPJpPkHKYL",
-      "durationMs": 25040,
-      "playedAt": "2026-12-16T16:39:36.541Z"
+      "album": "Operation: Doomsday (Complete)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
+      "url": "https://open.spotify.com/track/3DHwAcNbSb953gz2X8oo3h",
+      "durationMs": 240986,
+      "playedAt": "2026-12-18T13:20:21.338Z"
     }
   ],
   "topArtists": [
@@ -131,6 +139,12 @@
       "name": "Lars Vegas Trio",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
       "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
+      "genres": []
+    },
+    {
+      "name": "Erykah Badu",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba0c6238b7a474f21d016a38a",
+      "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX",
       "genres": []
     },
     {
@@ -156,15 +170,19 @@
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
       "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
       "genres": []
-    },
-    {
-      "name": "Guru",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba52ca5ab39f130ff72647ebb",
-      "url": "https://open.spotify.com/artist/6xyaria4AcxjRuJZLkWvMW",
-      "genres": []
     }
   ],
   "topTracks": [
+    {
+      "name": "Penitentiary Philosophy",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
+      "durationMs": 369826
+    },
     {
       "name": "Cosmic Girl - Remastered 2013",
       "artists": [
@@ -197,26 +215,6 @@
       "durationMs": 80248
     },
     {
-      "name": "Penitentiary Philosophy",
-      "artists": [
-        "Erykah Badu"
-      ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
-      "durationMs": 369826
-    },
-    {
-      "name": "Staten & kapitalet",
-      "artists": [
-        "Ebba Grön"
-      ],
-      "album": "Ebba Grön 1978 - 1982",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c12767a5b413c794d2c5a569",
-      "url": "https://open.spotify.com/track/4bofKUmzk2mYjUlsL3NVeF",
-      "durationMs": 326400
-    },
-    {
       "name": "La Vie en rose",
       "artists": [
         "Grace Jones"
@@ -247,6 +245,17 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
       "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
       "durationMs": 182724
+    },
+    {
+      "name": "nyc in 1940",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "nyc in 1940",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
+      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
+      "durationMs": 156611
     }
   ],
   "featuredPlaylists": []
