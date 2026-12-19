@@ -1,125 +1,116 @@
 {
-  "updatedAt": "2026-12-19T03:43:58.214Z",
+  "updatedAt": "2026-12-19T09:50:45.577Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "Sexy Mama - Live",
+      "name": "Gammal bröllopsmarsch",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/3QCWqj4YseCprX0kEvo5c1",
-      "durationMs": 362776,
-      "playedAt": "2026-12-18T13:57:46.451Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/16kCArgUGGLrbGDxy1T3uF",
+      "durationMs": 225013,
+      "playedAt": "2026-12-19T08:40:53.342Z"
     },
     {
-      "name": "Sunday - Live",
+      "name": "Vallåt från Jämtland",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/2MwXRhpyzJF4arnAI6bgLa",
-      "durationMs": 126551,
-      "playedAt": "2026-12-18T13:51:43.641Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/3sJI7yMJz2RwLtS31z3Dgc",
+      "durationMs": 114693,
+      "playedAt": "2026-12-19T08:37:11.303Z"
     },
     {
-      "name": "Love On A Two Way Street - Live",
+      "name": "Berg-Kirstis polska",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/1dZQXLbCGVjkKJXvcJ8CYX",
-      "durationMs": 242299,
-      "playedAt": "2026-12-18T13:49:37.079Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/6mNQG5XYpwSnnnfJDe3CFj",
+      "durationMs": 213986,
+      "playedAt": "2026-12-19T08:35:19.649Z"
     },
     {
-      "name": "Didn't I (Blow Your Mind This Time) - Live",
+      "name": "Gånglek från Älvdalen - Bonus Track",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/16j7HCuLwp0zOnjoPaQjyJ",
-      "durationMs": 333597,
-      "playedAt": "2026-12-18T13:45:34.777Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/1EKEJcfXIclOm5qfUi7TpA",
+      "durationMs": 118346,
+      "playedAt": "2026-12-19T08:31:48.626Z"
     },
     {
-      "name": "Just My Imagination - Live",
+      "name": "Brudmarsch efter Larshöga Jonke",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/5hxq2wCFTyJXydywcjxwgM",
-      "durationMs": 326779,
-      "playedAt": "2026-12-18T13:40:01.236Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/4Ejyw9gZeAWW7QzjtVWRdw",
+      "durationMs": 124120,
+      "playedAt": "2026-12-19T08:29:53.321Z"
     },
     {
-      "name": "My Girl - Live",
+      "name": "Visa från Järna",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/4dQALx6SrbgW8kJVYPysBu",
-      "durationMs": 202933,
-      "playedAt": "2026-12-18T13:34:34.447Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/2dST32Miy1Y7flUXrSgM7N",
+      "durationMs": 82013,
+      "playedAt": "2026-12-19T08:27:52.237Z"
     },
     {
-      "name": "La-La Means I Love You - Live",
+      "name": "Visa från Utanmyra - Bonus Track",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/0ObbcJs2ai53V8g3TPbxS1",
-      "durationMs": 390283,
-      "playedAt": "2026-12-18T13:31:11.534Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/42vVBscoEVlx6YuiLX9K7q",
+      "durationMs": 271906,
+      "playedAt": "2026-12-19T08:26:33.185Z"
     },
     {
-      "name": "Intro MC for The Delfonics Concert - Live",
+      "name": "Visa från Rättvik",
       "artists": [
-        "The Delfonics",
-        "Ray, Goodman & Brown"
+        "Jan Johansson"
       ],
-      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
-      "url": "https://open.spotify.com/track/5Azq2UGW0k6Y7DhkdY4YNT",
-      "durationMs": 98469,
-      "playedAt": "2026-12-18T13:24:41.241Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/5OfX2H74dOwUjr4Aw6HEiE",
+      "durationMs": 202986,
+      "playedAt": "2026-12-19T08:22:04.356Z"
     },
     {
-      "name": "Back in the Days (Skit)",
+      "name": "Leksands skänklåt",
       "artists": [
-        "MF DOOM"
+        "Jan Johansson"
       ],
-      "album": "Operation: Doomsday (Complete)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
-      "url": "https://open.spotify.com/track/6rhWk1Lkif0NCyDG64eMgC",
-      "durationMs": 45306,
-      "playedAt": "2026-12-18T13:21:06.640Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/6xz1YWi4Fvld47xYDRoh3F",
+      "durationMs": 180813,
+      "playedAt": "2026-12-19T08:18:44.342Z"
     },
     {
-      "name": "The Finest",
+      "name": "Gånglek från Älvdalen",
       "artists": [
-        "MF DOOM",
-        "Tommy Gunn"
+        "Jan Johansson"
       ],
-      "album": "Operation: Doomsday (Complete)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
-      "url": "https://open.spotify.com/track/3DHwAcNbSb953gz2X8oo3h",
-      "durationMs": 240986,
-      "playedAt": "2026-12-18T13:20:21.338Z"
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/5xFJjgYxqi2utu8m4yftYY",
+      "durationMs": 118466,
+      "playedAt": "2026-12-19T08:15:46.540Z"
     }
   ],
   "topArtists": [
@@ -215,6 +206,17 @@
       "durationMs": 80248
     },
     {
+      "name": "Intro MC for The Delfonics Concert - Live",
+      "artists": [
+        "The Delfonics",
+        "Ray, Goodman & Brown"
+      ],
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/5Azq2UGW0k6Y7DhkdY4YNT",
+      "durationMs": 98469
+    },
+    {
       "name": "La Vie en rose",
       "artists": [
         "Grace Jones"
@@ -245,17 +247,6 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
       "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
       "durationMs": 182724
-    },
-    {
-      "name": "nyc in 1940",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "nyc in 1940",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
-      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
-      "durationMs": 156611
     }
   ],
   "featuredPlaylists": []
