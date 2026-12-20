@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-20T13:00:21.913Z",
+  "updatedAt": "2026-12-20T17:53:03.622Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Rhymes Like Dimes",
+      "artists": [
+        "MF DOOM",
+        "DJ Cucumber Slice"
+      ],
+      "album": "Operation: Doomsday (Complete)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
+      "url": "https://open.spotify.com/track/6OkDb9fyi22Pr6QJIrUNdJ",
+      "durationMs": 258613,
+      "playedAt": "2026-12-20T15:35:11.094Z"
+    },
+    {
+      "name": "Doomsday",
+      "artists": [
+        "MF DOOM",
+        "Pebbles The Invisible Girl"
+      ],
+      "album": "Operation: Doomsday (Complete)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
+      "url": "https://open.spotify.com/track/7EQvdUJqZ2i7SWvSB2VqGA",
+      "durationMs": 298053,
+      "playedAt": "2026-12-20T15:30:52.526Z"
+    },
     {
       "name": "Emigrantvisa",
       "artists": [
@@ -89,28 +113,6 @@
       "url": "https://open.spotify.com/track/42vVBscoEVlx6YuiLX9K7q",
       "durationMs": 271906,
       "playedAt": "2026-12-19T08:26:33.185Z"
-    },
-    {
-      "name": "Visa från Rättvik",
-      "artists": [
-        "Jan Johansson"
-      ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/5OfX2H74dOwUjr4Aw6HEiE",
-      "durationMs": 202986,
-      "playedAt": "2026-12-19T08:22:04.356Z"
-    },
-    {
-      "name": "Leksands skänklåt",
-      "artists": [
-        "Jan Johansson"
-      ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/6xz1YWi4Fvld47xYDRoh3F",
-      "durationMs": 180813,
-      "playedAt": "2026-12-19T08:18:44.342Z"
     }
   ],
   "topArtists": [
@@ -157,9 +159,9 @@
       "genres": []
     },
     {
-      "name": "Jan Johansson",
-      "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
-      "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
+      "name": "MF DOOM",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6c8167ef48a872b6f190078f",
+      "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL",
       "genres": []
     }
   ],
@@ -239,15 +241,14 @@
       "durationMs": 182724
     },
     {
-      "name": "nyc in 1940",
+      "name": "The Time We Faced Doom (Skit)",
       "artists": [
-        "berlioz",
-        "Ted Jasper"
+        "MF DOOM"
       ],
-      "album": "nyc in 1940",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
-      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
-      "durationMs": 156611
+      "album": "Operation: Doomsday (Complete)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
+      "url": "https://open.spotify.com/track/49OICE23VHJS5iT64VdHHf",
+      "durationMs": 124746
     }
   ],
   "featuredPlaylists": []
