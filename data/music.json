@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-20T06:50:25.039Z",
+  "updatedAt": "2026-12-20T13:00:21.913Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Emigrantvisa",
+      "artists": [
+        "Jan Johansson"
+      ],
+      "album": "Jazz på svenska",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
+      "url": "https://open.spotify.com/track/5kjFu1dBCCqm0RPpjdgRQt",
+      "durationMs": 207733,
+      "playedAt": "2026-12-19T08:43:49.677Z"
+    },
     {
       "name": "Gammal bröllopsmarsch",
       "artists": [
@@ -100,17 +111,6 @@
       "url": "https://open.spotify.com/track/6xz1YWi4Fvld47xYDRoh3F",
       "durationMs": 180813,
       "playedAt": "2026-12-19T08:18:44.342Z"
-    },
-    {
-      "name": "Gånglek från Älvdalen",
-      "artists": [
-        "Jan Johansson"
-      ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/5xFJjgYxqi2utu8m4yftYY",
-      "durationMs": 118466,
-      "playedAt": "2026-12-19T08:15:46.540Z"
     }
   ],
   "topArtists": [
@@ -157,9 +157,9 @@
       "genres": []
     },
     {
-      "name": "Labi Siffre",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
-      "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
+      "name": "Jan Johansson",
+      "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
+      "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
       "genres": []
     }
   ],
@@ -173,16 +173,6 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
       "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
       "durationMs": 369826
-    },
-    {
-      "name": "Cosmic Girl - Remastered 2013",
-      "artists": [
-        "Jamiroquai"
-      ],
-      "album": "Travelling Without Moving (Remastered)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
-      "durationMs": 244146
     },
     {
       "name": "Wake Me Up",
@@ -247,6 +237,17 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
       "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
       "durationMs": 182724
+    },
+    {
+      "name": "nyc in 1940",
+      "artists": [
+        "berlioz",
+        "Ted Jasper"
+      ],
+      "album": "nyc in 1940",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
+      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
+      "durationMs": 156611
     }
   ],
   "featuredPlaylists": []
