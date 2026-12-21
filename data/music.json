@@ -1,118 +1,116 @@
 {
-  "updatedAt": "2026-12-21T06:48:44.812Z",
+  "updatedAt": "2026-12-21T16:34:14.148Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "Rhymes Like Dimes",
+      "name": "Tippa My Tongue",
       "artists": [
-        "MF DOOM",
-        "DJ Cucumber Slice"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Operation: Doomsday (Complete)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
-      "url": "https://open.spotify.com/track/6OkDb9fyi22Pr6QJIrUNdJ",
-      "durationMs": 258613,
-      "playedAt": "2026-12-20T15:35:11.094Z"
+      "album": "Return of the Dream Canteen",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2732e5ac4556c1da606025d16ef",
+      "url": "https://open.spotify.com/track/7BCxIjRsqbc9Yiy2haBCIK",
+      "durationMs": 260809,
+      "playedAt": "2026-12-21T15:09:24.775Z"
     },
     {
-      "name": "Doomsday",
+      "name": "Factory of Faith",
       "artists": [
-        "MF DOOM",
-        "Pebbles The Invisible Girl"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Operation: Doomsday (Complete)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
-      "url": "https://open.spotify.com/track/7EQvdUJqZ2i7SWvSB2VqGA",
-      "durationMs": 298053,
-      "playedAt": "2026-12-20T15:30:52.526Z"
+      "album": "I'm with You",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27396136a2ab5696812e9b26723",
+      "url": "https://open.spotify.com/track/6vLwOFz5BYeEJPyvgUea2D",
+      "durationMs": 259946,
+      "playedAt": "2026-12-21T15:05:06.978Z"
     },
     {
-      "name": "Emigrantvisa",
+      "name": "Suck My Kiss",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/5kjFu1dBCCqm0RPpjdgRQt",
-      "durationMs": 207733,
-      "playedAt": "2026-12-19T08:43:49.677Z"
+      "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70",
+      "url": "https://open.spotify.com/track/0psB5QzGb4653K0uaPgEyh",
+      "durationMs": 217133,
+      "playedAt": "2026-12-21T15:00:50.054Z"
     },
     {
-      "name": "Gammal bröllopsmarsch",
+      "name": "Aeroplane",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/16kCArgUGGLrbGDxy1T3uF",
-      "durationMs": 225013,
-      "playedAt": "2026-12-19T08:40:53.342Z"
+      "album": "One Hot Minute (Deluxe Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737f3dcf99224570b053294ccf",
+      "url": "https://open.spotify.com/track/0VLdJcQUsqHBBwqPp4CIKJ",
+      "durationMs": 285066,
+      "playedAt": "2026-12-21T14:57:15.871Z"
     },
     {
-      "name": "Vallåt från Jämtland",
+      "name": "White Braids & Pillow Chair",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/3sJI7yMJz2RwLtS31z3Dgc",
-      "durationMs": 114693,
-      "playedAt": "2026-12-19T08:37:11.303Z"
+      "album": "Unlimited Love",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273000db23d185de8c78efabd92",
+      "url": "https://open.spotify.com/track/62MNMZaNTYWqjsD0Isce0l",
+      "durationMs": 220523,
+      "playedAt": "2026-12-21T14:52:33.874Z"
     },
     {
-      "name": "Berg-Kirstis polska",
+      "name": "By the Way",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/6mNQG5XYpwSnnnfJDe3CFj",
-      "durationMs": 213986,
-      "playedAt": "2026-12-19T08:35:19.649Z"
+      "album": "By the Way (Deluxe Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4",
+      "url": "https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe",
+      "durationMs": 216933,
+      "playedAt": "2026-12-21T14:48:56.384Z"
     },
     {
-      "name": "Gånglek från Älvdalen - Bonus Track",
+      "name": "Tell Me Baby",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/1EKEJcfXIclOm5qfUi7TpA",
-      "durationMs": 118346,
-      "playedAt": "2026-12-19T08:31:48.626Z"
+      "album": "Stadium Arcadium",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27309fd83d32aee93dceba78517",
+      "url": "https://open.spotify.com/track/0itNMuBHye9fu392b4e9oa",
+      "durationMs": 247666,
+      "playedAt": "2026-12-21T14:45:22.472Z"
     },
     {
-      "name": "Brudmarsch efter Larshöga Jonke",
+      "name": "Easily",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/4Ejyw9gZeAWW7QzjtVWRdw",
-      "durationMs": 124120,
-      "playedAt": "2026-12-19T08:29:53.321Z"
+      "album": "Californication",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a9249ebb15ca7a5b75f16a90",
+      "url": "https://open.spotify.com/track/3DmOWG8OD9eR12180fmJqf",
+      "durationMs": 231333,
+      "playedAt": "2026-12-21T14:41:17.745Z"
     },
     {
-      "name": "Visa från Järna",
+      "name": "Goodbye Angels",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/2dST32Miy1Y7flUXrSgM7N",
-      "durationMs": 82013,
-      "playedAt": "2026-12-19T08:27:52.237Z"
+      "album": "The Getaway",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27358406b3f1ac3ceaff7a64fef",
+      "url": "https://open.spotify.com/track/2XTkpF9T2PKvcLgamGJGx1",
+      "durationMs": 268733,
+      "playedAt": "2026-12-21T14:37:29.439Z"
     },
     {
-      "name": "Visa från Utanmyra - Bonus Track",
+      "name": "The Adventures of Rain Dance Maggie",
       "artists": [
-        "Jan Johansson"
+        "Red Hot Chili Peppers"
       ],
-      "album": "Jazz på svenska",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27334190c904a52720a3ffcad76",
-      "url": "https://open.spotify.com/track/42vVBscoEVlx6YuiLX9K7q",
-      "durationMs": 271906,
-      "playedAt": "2026-12-19T08:26:33.185Z"
+      "album": "I'm with You",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27396136a2ab5696812e9b26723",
+      "url": "https://open.spotify.com/track/0PgNhIg5n0UAOBVn43b8b6",
+      "durationMs": 282400,
+      "playedAt": "2026-12-21T14:33:03.742Z"
     }
   ],
   "topArtists": [
@@ -129,15 +127,21 @@
       "genres": []
     },
     {
-      "name": "Lars Vegas Trio",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
-      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
+      "name": "Red Hot Chili Peppers",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
+      "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5",
       "genres": []
     },
     {
       "name": "Erykah Badu",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba0c6238b7a474f21d016a38a",
       "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX",
+      "genres": []
+    },
+    {
+      "name": "Lars Vegas Trio",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
+      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
       "genres": []
     },
     {
@@ -156,12 +160,6 @@
       "name": "Jan Johansson",
       "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
       "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
-      "genres": []
-    },
-    {
-      "name": "Labi Siffre",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
-      "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
       "genres": []
     }
   ],
@@ -185,6 +183,16 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
       "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
       "durationMs": 80248
+    },
+    {
+      "name": "My Life",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
+      "durationMs": 239573
     },
     {
       "name": "Intro MC for The Delfonics Concert - Live",
@@ -238,17 +246,6 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
       "url": "https://open.spotify.com/track/49OICE23VHJS5iT64VdHHf",
       "durationMs": 124746
-    },
-    {
-      "name": "nyc in 1940",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "nyc in 1940",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735e2862147ef657cddb6685f6",
-      "url": "https://open.spotify.com/track/3YbFagT5wCU8M9xLdVID4j",
-      "durationMs": 156611
     }
   ],
   "featuredPlaylists": []
