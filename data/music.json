@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-22T11:56:02.826Z",
+  "updatedAt": "2026-12-22T18:44:50.700Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "När vi gräver guld i USA",
+      "artists": [
+        "Glenmark Eriksson Strömstedt",
+        "Anders Glenmark",
+        "Orup",
+        "Niklas Strömstedt"
+      ],
+      "album": "Glenmark Eriksson Strömstedt",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27391e6dade35ceb9b875ee83cc",
+      "url": "https://open.spotify.com/track/3iAJRvvn8pywXZtvBNNP71",
+      "durationMs": 247213,
+      "playedAt": "2026-12-22T07:14:56.077Z"
+    },
     {
       "name": "Make Me Cry",
       "artists": [
@@ -108,17 +122,6 @@
       "url": "https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe",
       "durationMs": 216933,
       "playedAt": "2026-12-21T14:48:56.384Z"
-    },
-    {
-      "name": "Tell Me Baby",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ],
-      "album": "Stadium Arcadium",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27309fd83d32aee93dceba78517",
-      "url": "https://open.spotify.com/track/0itNMuBHye9fu392b4e9oa",
-      "durationMs": 247666,
-      "playedAt": "2026-12-21T14:45:22.472Z"
     }
   ],
   "topArtists": [
