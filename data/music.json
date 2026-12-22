@@ -1,7 +1,48 @@
 {
-  "updatedAt": "2026-12-22T04:02:40.356Z",
+  "updatedAt": "2026-12-22T11:56:02.826Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Make Me Cry",
+      "artists": [
+        "Pip Millett"
+      ],
+      "album": "Make Me Cry",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2739bbde3747e7088f777def7f1",
+      "url": "https://open.spotify.com/track/6zR3jAXgWCs9wmW1r4XGyk",
+      "durationMs": 162973,
+      "playedAt": "2026-12-22T07:13:53.687Z"
+    },
+    {
+      "name": "We Trying to Stay Alive (feat. John Forté & Pras)",
+      "artists": [
+        "Wyclef Jean",
+        "John Forte",
+        "Pras"
+      ],
+      "album": "Wyclef Jean presents The Carnival featuring Refugee Allstars (feat. Refugee All Stars)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730e14aa8361fbf8b5648fc3b7",
+      "url": "https://open.spotify.com/track/4wwRROf47MXBX5u5Knwixx",
+      "durationMs": 191533,
+      "playedAt": "2026-12-22T07:11:13.800Z"
+    },
+    {
+      "name": "COMMUNITY (feat. Dave Chappelle, Mo Amer, Donnell Rawlings & Issa Ali)",
+      "artists": [
+        "NARCY",
+        "NIKO IS",
+        "Talib Kweli",
+        "Dave Chappelle",
+        "Mo Amer",
+        "Donnell Rawlings",
+        "Issa Ali"
+      ],
+      "album": "TO BE AN (ARAB)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bfe21666ecd8c2f5d96913e5",
+      "url": "https://open.spotify.com/track/4PfnZvdIhcOns32bP8VxIq",
+      "durationMs": 319180,
+      "playedAt": "2026-12-22T07:08:05.283Z"
+    },
     {
       "name": "Tippa My Tongue",
       "artists": [
@@ -78,39 +119,6 @@
       "url": "https://open.spotify.com/track/0itNMuBHye9fu392b4e9oa",
       "durationMs": 247666,
       "playedAt": "2026-12-21T14:45:22.472Z"
-    },
-    {
-      "name": "Easily",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ],
-      "album": "Californication",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a9249ebb15ca7a5b75f16a90",
-      "url": "https://open.spotify.com/track/3DmOWG8OD9eR12180fmJqf",
-      "durationMs": 231333,
-      "playedAt": "2026-12-21T14:41:17.745Z"
-    },
-    {
-      "name": "Goodbye Angels",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ],
-      "album": "The Getaway",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27358406b3f1ac3ceaff7a64fef",
-      "url": "https://open.spotify.com/track/2XTkpF9T2PKvcLgamGJGx1",
-      "durationMs": 268733,
-      "playedAt": "2026-12-21T14:37:29.439Z"
-    },
-    {
-      "name": "The Adventures of Rain Dance Maggie",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ],
-      "album": "I'm with You",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27396136a2ab5696812e9b26723",
-      "url": "https://open.spotify.com/track/0PgNhIg5n0UAOBVn43b8b6",
-      "durationMs": 282400,
-      "playedAt": "2026-12-21T14:33:03.742Z"
     }
   ],
   "topArtists": [
