@@ -1,127 +1,119 @@
 {
-  "updatedAt": "2026-12-23T18:50:33.034Z",
+  "updatedAt": "2026-12-23T23:38:23.373Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "När vi gräver guld i USA",
+      "name": "Twilight Time",
       "artists": [
-        "Glenmark Eriksson Strömstedt",
-        "Anders Glenmark",
-        "Orup",
-        "Niklas Strömstedt"
+        "The Platters"
       ],
-      "album": "Glenmark Eriksson Strömstedt",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27391e6dade35ceb9b875ee83cc",
-      "url": "https://open.spotify.com/track/3iAJRvvn8pywXZtvBNNP71",
-      "durationMs": 247213,
-      "playedAt": "2026-12-22T07:14:56.077Z"
+      "album": "The Magic Touch: An Anthology",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ac0aac6ed98961ecea05ecb1",
+      "url": "https://open.spotify.com/track/6qsRKJJHLGSCPsdt2jEs2t",
+      "durationMs": 165400,
+      "playedAt": "2026-12-23T22:47:13.728Z"
     },
     {
-      "name": "Make Me Cry",
+      "name": "La Grange (2005 Remaster)",
       "artists": [
-        "Pip Millett"
+        "ZZ Top"
       ],
-      "album": "Make Me Cry",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2739bbde3747e7088f777def7f1",
-      "url": "https://open.spotify.com/track/6zR3jAXgWCs9wmW1r4XGyk",
-      "durationMs": 162973,
-      "playedAt": "2026-12-22T07:13:53.687Z"
+      "album": "Tres Hombres (Expanded 2006 Remaster)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273db9c5945ce3a3f873695d18a",
+      "url": "https://open.spotify.com/track/0u6JFVn0KHHlidZxNL9gVE",
+      "durationMs": 230480,
+      "playedAt": "2026-12-23T22:44:10.696Z"
     },
     {
-      "name": "We Trying to Stay Alive (feat. John Forté & Pras)",
+      "name": "Ring My Bell",
       "artists": [
-        "Wyclef Jean",
-        "John Forte",
-        "Pras"
+        "Anita Ward"
       ],
-      "album": "Wyclef Jean presents The Carnival featuring Refugee Allstars (feat. Refugee All Stars)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730e14aa8361fbf8b5648fc3b7",
-      "url": "https://open.spotify.com/track/4wwRROf47MXBX5u5Knwixx",
-      "durationMs": 191533,
-      "playedAt": "2026-12-22T07:11:13.800Z"
+      "album": "Ring My Bell",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733b0e0d19618f2dec4531f368",
+      "url": "https://open.spotify.com/track/7GK2KVYH8FrTC9zehmjVMd",
+      "durationMs": 491933,
+      "playedAt": "2026-12-23T22:40:22.882Z"
     },
     {
-      "name": "COMMUNITY (feat. Dave Chappelle, Mo Amer, Donnell Rawlings & Issa Ali)",
+      "name": "Jönssonligan Theme (From \"Jönssonligan\")",
       "artists": [
-        "NARCY",
-        "NIKO IS",
-        "Talib Kweli",
-        "Dave Chappelle",
-        "Mo Amer",
-        "Donnell Rawlings",
-        "Issa Ali"
+        "Ragnar Grippe"
       ],
-      "album": "TO BE AN (ARAB)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bfe21666ecd8c2f5d96913e5",
-      "url": "https://open.spotify.com/track/4PfnZvdIhcOns32bP8VxIq",
-      "durationMs": 319180,
-      "playedAt": "2026-12-22T07:08:05.283Z"
+      "album": "FILM",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737b766d939a53b5890edfe53d",
+      "url": "https://open.spotify.com/track/7y4WZ3wEnrNI4EXvRHcFcH",
+      "durationMs": 306506,
+      "playedAt": "2026-12-23T22:32:13.959Z"
     },
     {
-      "name": "Tippa My Tongue",
+      "name": "Fångad av en stormvind - Swedish Version",
       "artists": [
-        "Red Hot Chili Peppers"
+        "Carola"
       ],
-      "album": "Return of the Dream Canteen",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2732e5ac4556c1da606025d16ef",
-      "url": "https://open.spotify.com/track/7BCxIjRsqbc9Yiy2haBCIK",
-      "durationMs": 260809,
-      "playedAt": "2026-12-21T15:09:24.775Z"
+      "album": "Främling 25 år",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a14ae7a636e576fb179271a9",
+      "url": "https://open.spotify.com/track/06xX9E1BTTwyOwyaBuszSK",
+      "durationMs": 180760,
+      "playedAt": "2026-12-23T22:27:10.484Z"
     },
     {
-      "name": "Factory of Faith",
+      "name": "Low Rider - Kyle Watson Remix",
       "artists": [
-        "Red Hot Chili Peppers"
+        "War",
+        "Kyle Watson"
       ],
-      "album": "I'm with You",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27396136a2ab5696812e9b26723",
-      "url": "https://open.spotify.com/track/6vLwOFz5BYeEJPyvgUea2D",
-      "durationMs": 259946,
-      "playedAt": "2026-12-21T15:05:06.978Z"
+      "album": "Low Rider (Kyle Watson Remix)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27385051a16d6b5a403d08e9694",
+      "url": "https://open.spotify.com/track/5JA85EYInaPr1SehlXtMXG",
+      "durationMs": 200788,
+      "playedAt": "2026-12-23T22:24:12.529Z"
     },
     {
-      "name": "Suck My Kiss",
+      "name": "Gonna Dance with Somebody",
       "artists": [
-        "Red Hot Chili Peppers"
+        "Alle Farben",
+        "LUM!X",
+        "Noel Holler"
       ],
-      "album": "Blood Sugar Sex Magik (Deluxe Edition)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70",
-      "url": "https://open.spotify.com/track/0psB5QzGb4653K0uaPgEyh",
-      "durationMs": 217133,
-      "playedAt": "2026-12-21T15:00:50.054Z"
+      "album": "Gonna Dance with Somebody",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b745b677b4c6ea5dfd921126",
+      "url": "https://open.spotify.com/track/0nlRe1XOzQwMKf03opmry7",
+      "durationMs": 187655,
+      "playedAt": "2026-12-23T22:20:54.766Z"
     },
     {
-      "name": "Aeroplane",
+      "name": "Everyday Normal Guy 2",
       "artists": [
-        "Red Hot Chili Peppers"
+        "Jon Lajoie"
       ],
-      "album": "One Hot Minute (Deluxe Edition)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737f3dcf99224570b053294ccf",
-      "url": "https://open.spotify.com/track/0VLdJcQUsqHBBwqPp4CIKJ",
-      "durationMs": 285066,
-      "playedAt": "2026-12-21T14:57:15.871Z"
+      "album": "You Want Some of This?",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ec0a9eea5aa9110401cebaf4",
+      "url": "https://open.spotify.com/track/2hhFpD32iXUd4GaCu6T4wn",
+      "durationMs": 195693,
+      "playedAt": "2026-12-23T22:17:50.263Z"
     },
     {
-      "name": "White Braids & Pillow Chair",
+      "name": "Bad Moon Rising",
       "artists": [
-        "Red Hot Chili Peppers"
+        "Creedence Clearwater Revival"
       ],
-      "album": "Unlimited Love",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273000db23d185de8c78efabd92",
-      "url": "https://open.spotify.com/track/62MNMZaNTYWqjsD0Isce0l",
-      "durationMs": 220523,
-      "playedAt": "2026-12-21T14:52:33.874Z"
+      "album": "Green River (Expanded Edition)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733efcd243aaa5638f55318f91",
+      "url": "https://open.spotify.com/track/20OFwXhEXf12DzwXmaV7fj",
+      "durationMs": 141600,
+      "playedAt": "2026-12-23T22:14:37.378Z"
     },
     {
-      "name": "By the Way",
+      "name": "Obliqua Ensamble",
       "artists": [
-        "Red Hot Chili Peppers"
+        "OLING"
       ],
-      "album": "By the Way (Deluxe Edition)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4",
-      "url": "https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe",
-      "durationMs": 216933,
-      "playedAt": "2026-12-21T14:48:56.384Z"
+      "album": "Aves EP",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27314a057fcbc9c52accf8dc75c",
+      "url": "https://open.spotify.com/track/2FoFhA8NExR5FQIHWw2jPg",
+      "durationMs": 459788,
+      "playedAt": "2026-12-23T22:12:18.783Z"
     }
   ],
   "topArtists": [
