@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-24T19:04:13.613Z",
+  "updatedAt": "2026-12-24T23:39:46.613Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Winter Song",
+      "artists": [
+        "Zara Larsson"
+      ],
+      "album": "Honor The Light",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273405dda1c5522c718d20de634",
+      "url": "https://open.spotify.com/track/3UwzSVO6CzZRGFgyeuM9qf",
+      "durationMs": 185066,
+      "playedAt": "2026-12-24T19:36:58.702Z"
+    },
     {
       "name": "Twilight Time",
       "artists": [
@@ -103,17 +114,6 @@
       "url": "https://open.spotify.com/track/20OFwXhEXf12DzwXmaV7fj",
       "durationMs": 141600,
       "playedAt": "2026-12-23T22:14:37.378Z"
-    },
-    {
-      "name": "Obliqua Ensamble",
-      "artists": [
-        "OLING"
-      ],
-      "album": "Aves EP",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27314a057fcbc9c52accf8dc75c",
-      "url": "https://open.spotify.com/track/2FoFhA8NExR5FQIHWw2jPg",
-      "durationMs": 459788,
-      "playedAt": "2026-12-23T22:12:18.783Z"
     }
   ],
   "topArtists": [
