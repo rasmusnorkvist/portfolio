@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-25T04:29:27.911Z",
+  "updatedAt": "2026-12-25T11:44:11.411Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Santa Tell Me",
+      "artists": [
+        "Ariana Grande"
+      ],
+      "album": "Santa Tell Me",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+      "durationMs": 204093,
+      "playedAt": "2026-12-24T19:37:27.292Z"
+    },
     {
       "name": "Winter Song",
       "artists": [
@@ -103,17 +114,6 @@
       "url": "https://open.spotify.com/track/2hhFpD32iXUd4GaCu6T4wn",
       "durationMs": 195693,
       "playedAt": "2026-12-23T22:17:50.263Z"
-    },
-    {
-      "name": "Bad Moon Rising",
-      "artists": [
-        "Creedence Clearwater Revival"
-      ],
-      "album": "Green River (Expanded Edition)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733efcd243aaa5638f55318f91",
-      "url": "https://open.spotify.com/track/20OFwXhEXf12DzwXmaV7fj",
-      "durationMs": 141600,
-      "playedAt": "2026-12-23T22:14:37.378Z"
     }
   ],
   "topArtists": [
