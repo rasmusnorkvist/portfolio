@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-27T22:45:26.227Z",
+  "updatedAt": "2026-12-28T02:38:09.348Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Penitentiary Philosophy",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
+      "durationMs": 369826,
+      "playedAt": "2026-12-27T15:51:20.274Z"
+    },
     {
       "name": "Santa Tell Me",
       "artists": [
@@ -101,19 +112,6 @@
       "url": "https://open.spotify.com/track/5JA85EYInaPr1SehlXtMXG",
       "durationMs": 200788,
       "playedAt": "2026-12-23T22:24:12.529Z"
-    },
-    {
-      "name": "Gonna Dance with Somebody",
-      "artists": [
-        "Alle Farben",
-        "LUM!X",
-        "Noel Holler"
-      ],
-      "album": "Gonna Dance with Somebody",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b745b677b4c6ea5dfd921126",
-      "url": "https://open.spotify.com/track/0nlRe1XOzQwMKf03opmry7",
-      "durationMs": 187655,
-      "playedAt": "2026-12-23T22:20:54.766Z"
     }
   ],
   "topArtists": [
@@ -121,12 +119,6 @@
       "name": "Awon",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf0a2f6a6a6b0bd539dbe3341",
       "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf",
-      "genres": []
-    },
-    {
-      "name": "berlioz",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
-      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
       "genres": []
     },
     {
@@ -145,6 +137,12 @@
       "name": "Lars Vegas Trio",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
       "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
       "genres": []
     },
     {
@@ -209,27 +207,6 @@
       "durationMs": 98469
     },
     {
-      "name": "La Vie en rose",
-      "artists": [
-        "Grace Jones"
-      ],
-      "album": "Portfolio",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273065b99c2688ccc61113e9fb7",
-      "url": "https://open.spotify.com/track/5yJrl2r0vr6u9BXqQXZE3V",
-      "durationMs": 448000
-    },
-    {
-      "name": "deep in it",
-      "artists": [
-        "berlioz",
-        "Ted Jasper"
-      ],
-      "album": "deep in it",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737746e291c442b50b4dfe6806",
-      "url": "https://open.spotify.com/track/6IoDmKMOqGMYwny9MjQ6dg",
-      "durationMs": 154862
-    },
-    {
       "name": "Actual Proof",
       "artists": [
         "Awon",
@@ -249,6 +226,26 @@
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
       "url": "https://open.spotify.com/track/49OICE23VHJS5iT64VdHHf",
       "durationMs": 124746
+    },
+    {
+      "name": "Cosmic Girl - Remastered 2013",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "album": "Travelling Without Moving (Remastered)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
+      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
+      "durationMs": 244146
+    },
+    {
+      "name": "Hey Sugah - Interlude",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/0xgkQ67LbDWjL86nIHeXS3",
+      "durationMs": 51266
     }
   ],
   "featuredPlaylists": []
