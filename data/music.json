@@ -1,169 +1,121 @@
 {
-  "updatedAt": "2026-12-28T10:47:47.438Z",
+  "updatedAt": "2026-12-28T21:19:45.350Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
-      "name": "Penitentiary Philosophy",
+      "name": "Dusty Rhodes",
       "artists": [
-        "Erykah Badu"
+        "Gerald Bailey",
+        "David Agee"
       ],
-      "album": "Mama's Gun",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
-      "durationMs": 369826,
-      "playedAt": "2026-12-27T15:51:20.274Z"
+      "album": "Migration Climate",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f879de595f811a008fed2e9f",
+      "url": "https://open.spotify.com/track/1Ij2mvxmCV825mU4DCqWMn",
+      "durationMs": 125133,
+      "playedAt": "2026-12-28T17:03:31.221Z"
     },
     {
-      "name": "Santa Tell Me",
+      "name": "Livin' On A Prayer",
       "artists": [
-        "Ariana Grande"
+        "Bon Jovi"
       ],
-      "album": "Santa Tell Me",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
-      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
-      "durationMs": 204093,
-      "playedAt": "2026-12-25T10:50:04.987Z"
+      "album": "Slippery When Wet",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
+      "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
+      "durationMs": 249293,
+      "playedAt": "2026-12-28T17:01:29.102Z"
     },
     {
-      "name": "Santa Tell Me",
+      "name": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
       "artists": [
-        "Ariana Grande"
+        "Elton John"
       ],
-      "album": "Santa Tell Me",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
-      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
-      "durationMs": 204093,
-      "playedAt": "2026-12-24T19:37:27.292Z"
+      "album": "Honky Chateau",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
+      "url": "https://open.spotify.com/track/3gdewACMIVMEWVbyb8O9sY",
+      "durationMs": 281613,
+      "playedAt": "2026-12-28T16:57:22.823Z"
     },
     {
-      "name": "Winter Song",
+      "name": "Renegade",
       "artists": [
-        "Zara Larsson"
+        "Big Red Machine",
+        "Taylor Swift"
       ],
-      "album": "Honor The Light",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273405dda1c5522c718d20de634",
-      "url": "https://open.spotify.com/track/3UwzSVO6CzZRGFgyeuM9qf",
-      "durationMs": 185066,
-      "playedAt": "2026-12-24T19:36:58.702Z"
+      "album": "How Long Do You Think It's Gonna Last?",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273fbab613f887083f7ee11a1de",
+      "url": "https://open.spotify.com/track/73W5aXorr5vxrySFcoZqIN",
+      "durationMs": 254466,
+      "playedAt": "2026-12-28T16:52:44.221Z"
     },
     {
-      "name": "Twilight Time",
+      "name": "Smile",
       "artists": [
-        "The Platters"
+        "Lily Allen"
       ],
-      "album": "The Magic Touch: An Anthology",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ac0aac6ed98961ecea05ecb1",
-      "url": "https://open.spotify.com/track/6qsRKJJHLGSCPsdt2jEs2t",
-      "durationMs": 165400,
-      "playedAt": "2026-12-23T22:47:13.728Z"
+      "album": "Alright, Still (Deluxe)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f44ea7ef8d5c793399bae7af",
+      "url": "https://open.spotify.com/track/79z9QkhHePTFsSeVw9uyj0",
+      "durationMs": 196893,
+      "playedAt": "2026-12-28T16:48:32.822Z"
     },
     {
-      "name": "La Grange (2005 Remaster)",
+      "name": "In My Life - Remastered 2009",
       "artists": [
-        "ZZ Top"
+        "The Beatles"
       ],
-      "album": "Tres Hombres (Expanded 2006 Remaster)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273db9c5945ce3a3f873695d18a",
-      "url": "https://open.spotify.com/track/0u6JFVn0KHHlidZxNL9gVE",
-      "durationMs": 230480,
-      "playedAt": "2026-12-23T22:44:10.696Z"
+      "album": "Rubber Soul (Remastered 2009)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ed801e58a9ababdea6ac7ce4",
+      "url": "https://open.spotify.com/track/3KfbEIOC7YIv90FIfNSZpo",
+      "durationMs": 146333,
+      "playedAt": "2026-12-28T16:45:18.927Z"
     },
     {
-      "name": "Ring My Bell",
+      "name": "Ain't No Stopping Us Now",
       "artists": [
-        "Anita Ward"
+        "Risco Connection"
       ],
-      "album": "Ring My Bell",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733b0e0d19618f2dec4531f368",
-      "url": "https://open.spotify.com/track/7GK2KVYH8FrTC9zehmjVMd",
-      "durationMs": 491933,
-      "playedAt": "2026-12-23T22:40:22.882Z"
+      "album": "Soul Jazz Records Presents Hustle! Reggae Disco: Kingston, London, New York",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27315497995bd05516ea0333a6b",
+      "url": "https://open.spotify.com/track/6FHPriuv8BPCe836SynyR9",
+      "durationMs": 372413,
+      "playedAt": "2026-12-28T16:42:34.322Z"
     },
     {
-      "name": "Jönssonligan Theme (From \"Jönssonligan\")",
+      "name": "You Stepped Into My Life",
       "artists": [
-        "Ragnar Grippe"
+        "Bee Gees"
       ],
-      "album": "FILM",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2737b766d939a53b5890edfe53d",
-      "url": "https://open.spotify.com/track/7y4WZ3wEnrNI4EXvRHcFcH",
-      "durationMs": 306506,
-      "playedAt": "2026-12-23T22:32:13.959Z"
+      "album": "Children Of The World",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
+      "url": "https://open.spotify.com/track/51VbUJoYc1TX1e7GPcLhFQ",
+      "durationMs": 206160,
+      "playedAt": "2026-12-28T16:36:06.924Z"
     },
     {
-      "name": "Fångad av en stormvind - Swedish Version",
+      "name": "Acapulco Straight",
       "artists": [
-        "Carola"
+        "Feed LA"
       ],
-      "album": "Främling 25 år",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273a14ae7a636e576fb179271a9",
-      "url": "https://open.spotify.com/track/06xX9E1BTTwyOwyaBuszSK",
-      "durationMs": 180760,
-      "playedAt": "2026-12-23T22:27:10.484Z"
+      "album": "Feed La",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f8c29e393906f0f83c04d83e",
+      "url": "https://open.spotify.com/track/5plCJn6jc3EcF11wR5bbvN",
+      "durationMs": 172249,
+      "playedAt": "2026-12-28T16:32:43.749Z"
     },
     {
-      "name": "Low Rider - Kyle Watson Remix",
+      "name": "My Soul",
       "artists": [
-        "War",
-        "Kyle Watson"
+        "Chisara Agor"
       ],
-      "album": "Low Rider (Kyle Watson Remix)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27385051a16d6b5a403d08e9694",
-      "url": "https://open.spotify.com/track/5JA85EYInaPr1SehlXtMXG",
-      "durationMs": 200788,
-      "playedAt": "2026-12-23T22:24:12.529Z"
+      "album": "My Soul",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735640352518d4f73fabf043ef",
+      "url": "https://open.spotify.com/track/3uXk98oTEHaqCFFdxsWT3Q",
+      "durationMs": 248868,
+      "playedAt": "2026-12-28T16:29:54.524Z"
     }
   ],
-  "topArtists": [
-    {
-      "name": "Awon",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf0a2f6a6a6b0bd539dbe3341",
-      "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf",
-      "genres": []
-    },
-    {
-      "name": "Red Hot Chili Peppers",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
-      "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5",
-      "genres": []
-    },
-    {
-      "name": "Erykah Badu",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba0c6238b7a474f21d016a38a",
-      "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX",
-      "genres": []
-    },
-    {
-      "name": "Lars Vegas Trio",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
-      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
-      "genres": []
-    },
-    {
-      "name": "berlioz",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
-      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
-      "genres": []
-    },
-    {
-      "name": "Cornelis Vreeswijk",
-      "imageUrl": "https://i.scdn.co/image/84522a0702bd39bbd7979254852358b914337e17",
-      "url": "https://open.spotify.com/artist/5B38ZGYpd0msq1LKOyz2r9",
-      "genres": []
-    },
-    {
-      "name": "MF DOOM",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6c8167ef48a872b6f190078f",
-      "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL",
-      "genres": []
-    },
-    {
-      "name": "Jan Johansson",
-      "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
-      "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
-      "genres": []
-    }
-  ],
+  "topArtists": [],
   "topTracks": [
     {
       "name": "Penitentiary Philosophy",
