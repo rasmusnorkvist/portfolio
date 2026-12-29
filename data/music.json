@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-29T11:58:27.471Z",
+  "updatedAt": "2026-12-29T19:46:46.328Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Booty",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2wdzfO6ZLUt9T1uMTa4lga",
+      "durationMs": 244560,
+      "playedAt": "2026-12-29T18:28:23.372Z"
+    },
+    {
+      "name": "Hey Sugah - Interlude",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/0xgkQ67LbDWjL86nIHeXS3",
+      "durationMs": 51266,
+      "playedAt": "2026-12-29T18:24:18.872Z"
+    },
+    {
+      "name": "Cleva",
+      "artists": [
+        "Erykah Badu",
+        "Roy Ayers"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/1GoTvQP3JEeA8oh5I9b2xc",
+      "durationMs": 225800,
+      "playedAt": "2026-12-29T18:23:27.515Z"
+    },
+    {
+      "name": "...& On",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/7LJz6DZS1tIRB06bbYbAPi",
+      "durationMs": 214133,
+      "playedAt": "2026-12-29T18:19:41.718Z"
+    },
+    {
+      "name": "My Life",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
+      "durationMs": 239573,
+      "playedAt": "2026-12-29T17:54:02.511Z"
+    },
+    {
+      "name": "Didn't Cha Know",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/7pv80uUHfocFqfTytu1MVi",
+      "durationMs": 238733,
+      "playedAt": "2026-12-29T17:50:02.967Z"
+    },
+    {
+      "name": "Penitentiary Philosophy",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
+      "durationMs": 369826,
+      "playedAt": "2026-12-29T17:46:04.211Z"
+    },
     {
       "name": "Take a Ride - Club Edit",
       "artists": [
@@ -34,84 +112,6 @@
       "url": "https://open.spotify.com/track/6AGOKlMZWLCaEJGnaROtF9",
       "durationMs": 210463,
       "playedAt": "2026-12-28T22:33:53.339Z"
-    },
-    {
-      "name": "Racing in the Street",
-      "artists": [
-        "Bruce Springsteen"
-      ],
-      "album": "Darkness On the Edge of Town",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27394971620d6c7f0805855ae6f",
-      "url": "https://open.spotify.com/track/4L6ZmbSmjH5swqGWrelrrN",
-      "durationMs": 416453,
-      "playedAt": "2026-12-28T22:30:25.851Z"
-    },
-    {
-      "name": "(Sittin' On) the Dock of the Bay",
-      "artists": [
-        "Otis Redding"
-      ],
-      "album": "Atlantic 60th: Soul, Sweat And Strut",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2732c584610c45a37bb87e8a5be",
-      "url": "https://open.spotify.com/track/50uGbeaQIxKiSc7jvRTjWx",
-      "durationMs": 166826,
-      "playedAt": "2026-12-28T22:23:12.567Z"
-    },
-    {
-      "name": "Soup for One",
-      "artists": [
-        "CHIC"
-      ],
-      "album": "Dance, Dance, Dance: The Best of Chic",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273966507d369a0de6da093d5f1",
-      "url": "https://open.spotify.com/track/2Rr4ZOnKXUrzjhMPkmkRjK",
-      "durationMs": 335066,
-      "playedAt": "2026-12-28T22:19:54.551Z"
-    },
-    {
-      "name": "Yesterday - Remastered 2009",
-      "artists": [
-        "The Beatles"
-      ],
-      "album": "Help! (Remastered 2009)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e3e3b64cea45265469d4cafa",
-      "url": "https://open.spotify.com/track/3BQHpFgAp4l80e1XslIjNI",
-      "durationMs": 125666,
-      "playedAt": "2026-12-28T22:14:22.515Z"
-    },
-    {
-      "name": "Dusty Rhodes",
-      "artists": [
-        "Gerald Bailey",
-        "David Agee"
-      ],
-      "album": "Migration Climate",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f879de595f811a008fed2e9f",
-      "url": "https://open.spotify.com/track/1Ij2mvxmCV825mU4DCqWMn",
-      "durationMs": 125133,
-      "playedAt": "2026-12-28T17:03:31.221Z"
-    },
-    {
-      "name": "Livin' On A Prayer",
-      "artists": [
-        "Bon Jovi"
-      ],
-      "album": "Slippery When Wet",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
-      "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
-      "durationMs": 249293,
-      "playedAt": "2026-12-28T17:01:29.102Z"
-    },
-    {
-      "name": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
-      "artists": [
-        "Elton John"
-      ],
-      "album": "Honky Chateau",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
-      "url": "https://open.spotify.com/track/3gdewACMIVMEWVbyb8O9sY",
-      "durationMs": 281613,
-      "playedAt": "2026-12-28T16:57:22.823Z"
     }
   ],
   "topArtists": [
@@ -122,15 +122,15 @@
       "genres": []
     },
     {
-      "name": "Red Hot Chili Peppers",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
-      "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5",
-      "genres": []
-    },
-    {
       "name": "Erykah Badu",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba0c6238b7a474f21d016a38a",
       "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX",
+      "genres": []
+    },
+    {
+      "name": "Red Hot Chili Peppers",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
+      "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5",
       "genres": []
     },
     {
@@ -176,6 +176,37 @@
       "durationMs": 369826
     },
     {
+      "name": "My Life",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
+      "durationMs": 239573
+    },
+    {
+      "name": "Hey Sugah - Interlude",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/0xgkQ67LbDWjL86nIHeXS3",
+      "durationMs": 51266
+    },
+    {
+      "name": "Cleva",
+      "artists": [
+        "Erykah Badu",
+        "Roy Ayers"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/1GoTvQP3JEeA8oh5I9b2xc",
+      "durationMs": 225800
+    },
+    {
       "name": "Introduction",
       "artists": [
         "Guru"
@@ -186,14 +217,14 @@
       "durationMs": 80248
     },
     {
-      "name": "My Life",
+      "name": "Booty",
       "artists": [
         "Erykah Badu"
       ],
       "album": "Mama's Gun",
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
-      "durationMs": 239573
+      "url": "https://open.spotify.com/track/2wdzfO6ZLUt9T1uMTa4lga",
+      "durationMs": 244560
     },
     {
       "name": "Intro MC for The Delfonics Concert - Live",
@@ -207,45 +238,14 @@
       "durationMs": 98469
     },
     {
-      "name": "Actual Proof",
-      "artists": [
-        "Awon",
-        "Phoniks"
-      ],
-      "album": "The Actual Proof",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273aef4500f9920f7a2464cc883",
-      "url": "https://open.spotify.com/track/7l4zu1bOOhIgxdsIEC80MH",
-      "durationMs": 182724
-    },
-    {
-      "name": "The Time We Faced Doom (Skit)",
-      "artists": [
-        "MF DOOM"
-      ],
-      "album": "Operation: Doomsday (Complete)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
-      "url": "https://open.spotify.com/track/49OICE23VHJS5iT64VdHHf",
-      "durationMs": 124746
-    },
-    {
-      "name": "Cosmic Girl - Remastered 2013",
-      "artists": [
-        "Jamiroquai"
-      ],
-      "album": "Travelling Without Moving (Remastered)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1",
-      "url": "https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK",
-      "durationMs": 244146
-    },
-    {
-      "name": "Hey Sugah - Interlude",
+      "name": "...& On",
       "artists": [
         "Erykah Badu"
       ],
       "album": "Mama's Gun",
       "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
-      "url": "https://open.spotify.com/track/0xgkQ67LbDWjL86nIHeXS3",
-      "durationMs": 51266
+      "url": "https://open.spotify.com/track/7LJz6DZS1tIRB06bbYbAPi",
+      "durationMs": 214133
     }
   ],
   "featuredPlaylists": []
