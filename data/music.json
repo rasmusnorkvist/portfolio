@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-28T21:19:45.350Z",
+  "updatedAt": "2026-12-29T03:52:26.919Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "World Wide Web",
+      "artists": [
+        "Nick Borgen"
+      ],
+      "album": "Melodifestivalfavoriter",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27308ac6513733292d48294e562",
+      "url": "https://open.spotify.com/track/597NerobfkV9DhKCySXXWF",
+      "durationMs": 175560,
+      "playedAt": "2026-12-28T22:36:45.851Z"
+    },
+    {
+      "name": "Put Your Records On",
+      "artists": [
+        "Ritt Momney"
+      ],
+      "album": "Put Your Records On",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b6a03ba333943c9925a711",
+      "url": "https://open.spotify.com/track/6AGOKlMZWLCaEJGnaROtF9",
+      "durationMs": 210463,
+      "playedAt": "2026-12-28T22:33:53.339Z"
+    },
+    {
+      "name": "Racing in the Street",
+      "artists": [
+        "Bruce Springsteen"
+      ],
+      "album": "Darkness On the Edge of Town",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27394971620d6c7f0805855ae6f",
+      "url": "https://open.spotify.com/track/4L6ZmbSmjH5swqGWrelrrN",
+      "durationMs": 416453,
+      "playedAt": "2026-12-28T22:30:25.851Z"
+    },
+    {
+      "name": "(Sittin' On) the Dock of the Bay",
+      "artists": [
+        "Otis Redding"
+      ],
+      "album": "Atlantic 60th: Soul, Sweat And Strut",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2732c584610c45a37bb87e8a5be",
+      "url": "https://open.spotify.com/track/50uGbeaQIxKiSc7jvRTjWx",
+      "durationMs": 166826,
+      "playedAt": "2026-12-28T22:23:12.567Z"
+    },
+    {
+      "name": "Soup for One",
+      "artists": [
+        "CHIC"
+      ],
+      "album": "Dance, Dance, Dance: The Best of Chic",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273966507d369a0de6da093d5f1",
+      "url": "https://open.spotify.com/track/2Rr4ZOnKXUrzjhMPkmkRjK",
+      "durationMs": 335066,
+      "playedAt": "2026-12-28T22:19:54.551Z"
+    },
+    {
+      "name": "Yesterday - Remastered 2009",
+      "artists": [
+        "The Beatles"
+      ],
+      "album": "Help! (Remastered 2009)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e3e3b64cea45265469d4cafa",
+      "url": "https://open.spotify.com/track/3BQHpFgAp4l80e1XslIjNI",
+      "durationMs": 125666,
+      "playedAt": "2026-12-28T22:14:22.515Z"
+    },
     {
       "name": "Dusty Rhodes",
       "artists": [
@@ -47,75 +113,58 @@
       "url": "https://open.spotify.com/track/73W5aXorr5vxrySFcoZqIN",
       "durationMs": 254466,
       "playedAt": "2026-12-28T16:52:44.221Z"
-    },
-    {
-      "name": "Smile",
-      "artists": [
-        "Lily Allen"
-      ],
-      "album": "Alright, Still (Deluxe)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f44ea7ef8d5c793399bae7af",
-      "url": "https://open.spotify.com/track/79z9QkhHePTFsSeVw9uyj0",
-      "durationMs": 196893,
-      "playedAt": "2026-12-28T16:48:32.822Z"
-    },
-    {
-      "name": "In My Life - Remastered 2009",
-      "artists": [
-        "The Beatles"
-      ],
-      "album": "Rubber Soul (Remastered 2009)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ed801e58a9ababdea6ac7ce4",
-      "url": "https://open.spotify.com/track/3KfbEIOC7YIv90FIfNSZpo",
-      "durationMs": 146333,
-      "playedAt": "2026-12-28T16:45:18.927Z"
-    },
-    {
-      "name": "Ain't No Stopping Us Now",
-      "artists": [
-        "Risco Connection"
-      ],
-      "album": "Soul Jazz Records Presents Hustle! Reggae Disco: Kingston, London, New York",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27315497995bd05516ea0333a6b",
-      "url": "https://open.spotify.com/track/6FHPriuv8BPCe836SynyR9",
-      "durationMs": 372413,
-      "playedAt": "2026-12-28T16:42:34.322Z"
-    },
-    {
-      "name": "You Stepped Into My Life",
-      "artists": [
-        "Bee Gees"
-      ],
-      "album": "Children Of The World",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27345b4e9481e0846c16553a048",
-      "url": "https://open.spotify.com/track/51VbUJoYc1TX1e7GPcLhFQ",
-      "durationMs": 206160,
-      "playedAt": "2026-12-28T16:36:06.924Z"
-    },
-    {
-      "name": "Acapulco Straight",
-      "artists": [
-        "Feed LA"
-      ],
-      "album": "Feed La",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f8c29e393906f0f83c04d83e",
-      "url": "https://open.spotify.com/track/5plCJn6jc3EcF11wR5bbvN",
-      "durationMs": 172249,
-      "playedAt": "2026-12-28T16:32:43.749Z"
-    },
-    {
-      "name": "My Soul",
-      "artists": [
-        "Chisara Agor"
-      ],
-      "album": "My Soul",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2735640352518d4f73fabf043ef",
-      "url": "https://open.spotify.com/track/3uXk98oTEHaqCFFdxsWT3Q",
-      "durationMs": 248868,
-      "playedAt": "2026-12-28T16:29:54.524Z"
     }
   ],
-  "topArtists": [],
+  "topArtists": [
+    {
+      "name": "Awon",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf0a2f6a6a6b0bd539dbe3341",
+      "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf",
+      "genres": []
+    },
+    {
+      "name": "Red Hot Chili Peppers",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
+      "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5",
+      "genres": []
+    },
+    {
+      "name": "Erykah Badu",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba0c6238b7a474f21d016a38a",
+      "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX",
+      "genres": []
+    },
+    {
+      "name": "Lars Vegas Trio",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
+      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
+      "genres": []
+    },
+    {
+      "name": "Cornelis Vreeswijk",
+      "imageUrl": "https://i.scdn.co/image/84522a0702bd39bbd7979254852358b914337e17",
+      "url": "https://open.spotify.com/artist/5B38ZGYpd0msq1LKOyz2r9",
+      "genres": []
+    },
+    {
+      "name": "MF DOOM",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6c8167ef48a872b6f190078f",
+      "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL",
+      "genres": []
+    },
+    {
+      "name": "Jan Johansson",
+      "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
+      "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
+      "genres": []
+    }
+  ],
   "topTracks": [
     {
       "name": "Penitentiary Philosophy",
