@@ -1,8 +1,264 @@
 {
-  "updatedAt": "2026-12-30T08:15:12.164Z",
-  "nowPlaying": null,
-  "recentlyPlayed": [],
-  "topArtists": [],
-  "topTracks": [],
+  "updatedAt": "2026-12-30T16:22:35.539Z",
+  "nowPlaying": {
+    "name": "Treasure",
+    "artists": [
+      "Bruno Mars"
+    ],
+    "album": "Unorthodox Jukebox",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27349055dce3554e72e82082980",
+    "url": "https://open.spotify.com/track/4G2Hbfwvn3oH7LxxPXjjGn",
+    "durationMs": 178560,
+    "isPlaying": true,
+    "progressMs": 44411
+  },
+  "recentlyPlayed": [
+    {
+      "name": "Paradise",
+      "artists": [
+        "Coldplay"
+      ],
+      "album": "Mylo Xyloto",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273de0cd11d7b31c3bd1fd5983d",
+      "url": "https://open.spotify.com/track/6nek1Nin9q48AVZcWs9e9D",
+      "durationMs": 278719,
+      "playedAt": "2026-12-30T16:21:53.850Z"
+    },
+    {
+      "name": "Runaway (U & I)",
+      "artists": [
+        "Galantis"
+      ],
+      "album": "Pharmacy",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b574d4c9929a31926d5faf1b",
+      "url": "https://open.spotify.com/track/46lFttIf5hnUZMGvjK0Wxo",
+      "durationMs": 227073,
+      "playedAt": "2026-12-30T16:17:18.144Z"
+    },
+    {
+      "name": "FourFiveSeconds",
+      "artists": [
+        "Rihanna",
+        "Kanye West",
+        "Paul McCartney"
+      ],
+      "album": "FourFiveSeconds",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27336a9ed72b45e54ff307641be",
+      "url": "https://open.spotify.com/track/78TTtXnFQPzwqlbtbwqN0y",
+      "durationMs": 188238,
+      "playedAt": "2026-12-30T16:13:34.039Z"
+    },
+    {
+      "name": "Heal the World",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "album": "Dangerous",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bf4cf0f48b94d0c8297b751a",
+      "url": "https://open.spotify.com/track/7woW97CfcWaKtuC6W5BP2K",
+      "durationMs": 384460,
+      "playedAt": "2026-12-30T16:09:14.632Z"
+    },
+    {
+      "name": "Finesse",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "album": "24K Magic",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273232711f7d66a1e19e89e28c5",
+      "url": "https://open.spotify.com/track/5XMkENs3GfeRza8MfVAhjK",
+      "durationMs": 191000,
+      "playedAt": "2026-12-30T16:02:53.247Z"
+    },
+    {
+      "name": "Call on Me - Radio Mix",
+      "artists": [
+        "Eric Prydz"
+      ],
+      "album": "Call on Me (Radio Mix)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731cd65e046a28cef435feff21",
+      "url": "https://open.spotify.com/track/1xNcBAoUw8Hz6LqK2jt4Ff",
+      "durationMs": 171360,
+      "playedAt": "2026-12-30T15:59:45.241Z"
+    },
+    {
+      "name": "A Sky Full of Stars",
+      "artists": [
+        "Coldplay"
+      ],
+      "album": "Ghost Stories",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e5a95573f1b91234630fd2cf",
+      "url": "https://open.spotify.com/track/0FDzzruyVECATHXKHFs9eJ",
+      "durationMs": 267866,
+      "playedAt": "2026-12-30T15:56:56.836Z"
+    },
+    {
+      "name": "Sit Next to Me",
+      "artists": [
+        "Foster The People"
+      ],
+      "album": "Sacred Hearts Club",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bcac82c5f8239e920cc68ced",
+      "url": "https://open.spotify.com/track/4BdGO1CaObRD4La9l5Zanz",
+      "durationMs": 243146,
+      "playedAt": "2026-12-30T15:52:32.032Z"
+    },
+    {
+      "name": "Sunny",
+      "artists": [
+        "Boney M."
+      ],
+      "album": "Take The Heat Off Me",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273dafd1cd6e9537ec8463ea691",
+      "url": "https://open.spotify.com/track/3pf96IFggfQuT6Gafqx2rt",
+      "durationMs": 242240,
+      "playedAt": "2026-12-30T15:48:31.872Z"
+    },
+    {
+      "name": "Beat It",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "album": "Thriller 25 Super Deluxe Edition",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
+      "url": "https://open.spotify.com/track/1OOtq8tRnDM8kG2gqUPjAj",
+      "durationMs": 258040,
+      "playedAt": "2026-12-30T15:44:32.662Z"
+    }
+  ],
+  "topArtists": [
+    {
+      "name": "Awon",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf0a2f6a6a6b0bd539dbe3341",
+      "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf",
+      "genres": []
+    },
+    {
+      "name": "Erykah Badu",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba0c6238b7a474f21d016a38a",
+      "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX",
+      "genres": []
+    },
+    {
+      "name": "Red Hot Chili Peppers",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
+      "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5",
+      "genres": []
+    },
+    {
+      "name": "Lars Vegas Trio",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb664aa203cb5d4c84eb132d89",
+      "url": "https://open.spotify.com/artist/3yYlLjIY2BlN0VJJZVWeV0",
+      "genres": []
+    },
+    {
+      "name": "berlioz",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
+      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
+      "genres": []
+    },
+    {
+      "name": "MF DOOM",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6c8167ef48a872b6f190078f",
+      "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL",
+      "genres": []
+    },
+    {
+      "name": "Jan Johansson",
+      "imageUrl": "https://i.scdn.co/image/ab6772690000c46c716d5f8f559b25146d633c15",
+      "url": "https://open.spotify.com/artist/6DEfX2tZzx9iANmaErvLGf",
+      "genres": []
+    },
+    {
+      "name": "Labi Siffre",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
+      "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
+      "genres": []
+    }
+  ],
+  "topTracks": [
+    {
+      "name": "Penitentiary Philosophy",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/4Nngx0azfbJibdS5oT3dG8",
+      "durationMs": 369826
+    },
+    {
+      "name": "My Life",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2rlN0SGPbhf9PhqmLb7n2D",
+      "durationMs": 239573
+    },
+    {
+      "name": "Hey Sugah - Interlude",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/0xgkQ67LbDWjL86nIHeXS3",
+      "durationMs": 51266
+    },
+    {
+      "name": "Cleva",
+      "artists": [
+        "Erykah Badu",
+        "Roy Ayers"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/1GoTvQP3JEeA8oh5I9b2xc",
+      "durationMs": 225800
+    },
+    {
+      "name": "Introduction",
+      "artists": [
+        "Guru"
+      ],
+      "album": "Jazzmatazz Volume 1",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273423fc787b53e081679cfc4c0",
+      "url": "https://open.spotify.com/track/2lg1lksPDgFTk2NOJ8bRxv",
+      "durationMs": 80248
+    },
+    {
+      "name": "Booty",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/2wdzfO6ZLUt9T1uMTa4lga",
+      "durationMs": 244560
+    },
+    {
+      "name": "Intro MC for The Delfonics Concert - Live",
+      "artists": [
+        "The Delfonics",
+        "Ray, Goodman & Brown"
+      ],
+      "album": "The Delfonics vs Ray, Goodman & Brown Live In Concert",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27384bfd4af1ad270186c20b088",
+      "url": "https://open.spotify.com/track/5Azq2UGW0k6Y7DhkdY4YNT",
+      "durationMs": 98469
+    },
+    {
+      "name": "...& On",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "album": "Mama's Gun",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+      "url": "https://open.spotify.com/track/7LJz6DZS1tIRB06bbYbAPi",
+      "durationMs": 214133
+    }
+  ],
   "featuredPlaylists": []
 }
