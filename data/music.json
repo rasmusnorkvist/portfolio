@@ -1,18 +1,107 @@
 {
-  "updatedAt": "2026-12-30T16:22:35.539Z",
-  "nowPlaying": {
-    "name": "Treasure",
-    "artists": [
-      "Bruno Mars"
-    ],
-    "album": "Unorthodox Jukebox",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27349055dce3554e72e82082980",
-    "url": "https://open.spotify.com/track/4G2Hbfwvn3oH7LxxPXjjGn",
-    "durationMs": 178560,
-    "isPlaying": true,
-    "progressMs": 44411
-  },
+  "updatedAt": "2026-12-30T22:17:56.942Z",
+  "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Meet Me Halfway",
+      "artists": [
+        "Black Eyed Peas"
+      ],
+      "album": "THE E.N.D. (THE ENERGY NEVER DIES) [Deluxe Version]",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730bd44f5ff9ecc99f7770acc5",
+      "url": "https://open.spotify.com/track/3F9ByoUqu31xU0I3G5xfVg",
+      "durationMs": 284373,
+      "playedAt": "2026-12-30T16:55:32.848Z"
+    },
+    {
+      "name": "Ms. Jackson",
+      "artists": [
+        "Outkast"
+      ],
+      "album": "Stankonia",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273153b3d6495031cb813a7451c",
+      "url": "https://open.spotify.com/track/0I3q5fE6wg7LIfHGngUTnV",
+      "durationMs": 270506,
+      "playedAt": "2026-12-30T16:50:51.437Z"
+    },
+    {
+      "name": "Stay",
+      "artists": [
+        "Rihanna",
+        "Mikky Ekko"
+      ],
+      "album": "Unapologetic (Deluxe)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736dee21d6cd1823e4d6231d37",
+      "url": "https://open.spotify.com/track/0GNI8K3VATWBABQFAzBAYe",
+      "durationMs": 240706,
+      "playedAt": "2026-12-30T16:46:23.963Z"
+    },
+    {
+      "name": "New Light",
+      "artists": [
+        "John Mayer"
+      ],
+      "album": "Sob Rock",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273779063301154e835a91a35e0",
+      "url": "https://open.spotify.com/track/4T6FWA703h6H7zk1FoSARw",
+      "durationMs": 217426,
+      "playedAt": "2026-12-30T16:42:26.265Z"
+    },
+    {
+      "name": "Starships",
+      "artists": [
+        "Nicki Minaj"
+      ],
+      "album": "Pink Friday: Roman Reloaded The Re-Up (Explicit Version)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ef9ad61e2a4f15606fd4ab15",
+      "url": "https://open.spotify.com/track/2EBCVPNAG46nbgs6jXPGvv",
+      "durationMs": 210626,
+      "playedAt": "2026-12-30T16:38:51.865Z"
+    },
+    {
+      "name": "Oops!...I Did It Again",
+      "artists": [
+        "Britney Spears"
+      ],
+      "album": "Oops!... I Did It Again",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c50b7d96737041f4bfd844d6",
+      "url": "https://open.spotify.com/track/6naxalmIoLFWR0siv8dnQQ",
+      "durationMs": 211160,
+      "playedAt": "2026-12-30T16:35:24.256Z"
+    },
+    {
+      "name": "Whatcha Say",
+      "artists": [
+        "Jason Derulo"
+      ],
+      "album": "Jason Derulo (International)",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273293e8055dd8814fcdf4742f7",
+      "url": "https://open.spotify.com/track/7xkQdy0cy5ymoWT7nedvLz",
+      "durationMs": 221253,
+      "playedAt": "2026-12-30T16:31:56.155Z"
+    },
+    {
+      "name": "It's Raining Men - Single Version",
+      "artists": [
+        "The Weather Girls"
+      ],
+      "album": "Party",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27304f4c3c1a30ed14174e25745",
+      "url": "https://open.spotify.com/track/1HyduXJnVTuP4qjK8pexq9",
+      "durationMs": 211533,
+      "playedAt": "2026-12-30T16:28:17.863Z"
+    },
+    {
+      "name": "Treasure",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "album": "Unorthodox Jukebox",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27349055dce3554e72e82082980",
+      "url": "https://open.spotify.com/track/4G2Hbfwvn3oH7LxxPXjjGn",
+      "durationMs": 178560,
+      "playedAt": "2026-12-30T16:24:49.332Z"
+    },
     {
       "name": "Paradise",
       "artists": [
@@ -23,107 +112,6 @@
       "url": "https://open.spotify.com/track/6nek1Nin9q48AVZcWs9e9D",
       "durationMs": 278719,
       "playedAt": "2026-12-30T16:21:53.850Z"
-    },
-    {
-      "name": "Runaway (U & I)",
-      "artists": [
-        "Galantis"
-      ],
-      "album": "Pharmacy",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b574d4c9929a31926d5faf1b",
-      "url": "https://open.spotify.com/track/46lFttIf5hnUZMGvjK0Wxo",
-      "durationMs": 227073,
-      "playedAt": "2026-12-30T16:17:18.144Z"
-    },
-    {
-      "name": "FourFiveSeconds",
-      "artists": [
-        "Rihanna",
-        "Kanye West",
-        "Paul McCartney"
-      ],
-      "album": "FourFiveSeconds",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27336a9ed72b45e54ff307641be",
-      "url": "https://open.spotify.com/track/78TTtXnFQPzwqlbtbwqN0y",
-      "durationMs": 188238,
-      "playedAt": "2026-12-30T16:13:34.039Z"
-    },
-    {
-      "name": "Heal the World",
-      "artists": [
-        "Michael Jackson"
-      ],
-      "album": "Dangerous",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bf4cf0f48b94d0c8297b751a",
-      "url": "https://open.spotify.com/track/7woW97CfcWaKtuC6W5BP2K",
-      "durationMs": 384460,
-      "playedAt": "2026-12-30T16:09:14.632Z"
-    },
-    {
-      "name": "Finesse",
-      "artists": [
-        "Bruno Mars"
-      ],
-      "album": "24K Magic",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273232711f7d66a1e19e89e28c5",
-      "url": "https://open.spotify.com/track/5XMkENs3GfeRza8MfVAhjK",
-      "durationMs": 191000,
-      "playedAt": "2026-12-30T16:02:53.247Z"
-    },
-    {
-      "name": "Call on Me - Radio Mix",
-      "artists": [
-        "Eric Prydz"
-      ],
-      "album": "Call on Me (Radio Mix)",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2731cd65e046a28cef435feff21",
-      "url": "https://open.spotify.com/track/1xNcBAoUw8Hz6LqK2jt4Ff",
-      "durationMs": 171360,
-      "playedAt": "2026-12-30T15:59:45.241Z"
-    },
-    {
-      "name": "A Sky Full of Stars",
-      "artists": [
-        "Coldplay"
-      ],
-      "album": "Ghost Stories",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273e5a95573f1b91234630fd2cf",
-      "url": "https://open.spotify.com/track/0FDzzruyVECATHXKHFs9eJ",
-      "durationMs": 267866,
-      "playedAt": "2026-12-30T15:56:56.836Z"
-    },
-    {
-      "name": "Sit Next to Me",
-      "artists": [
-        "Foster The People"
-      ],
-      "album": "Sacred Hearts Club",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273bcac82c5f8239e920cc68ced",
-      "url": "https://open.spotify.com/track/4BdGO1CaObRD4La9l5Zanz",
-      "durationMs": 243146,
-      "playedAt": "2026-12-30T15:52:32.032Z"
-    },
-    {
-      "name": "Sunny",
-      "artists": [
-        "Boney M."
-      ],
-      "album": "Take The Heat Off Me",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273dafd1cd6e9537ec8463ea691",
-      "url": "https://open.spotify.com/track/3pf96IFggfQuT6Gafqx2rt",
-      "durationMs": 242240,
-      "playedAt": "2026-12-30T15:48:31.872Z"
-    },
-    {
-      "name": "Beat It",
-      "artists": [
-        "Michael Jackson"
-      ],
-      "album": "Thriller 25 Super Deluxe Edition",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
-      "url": "https://open.spotify.com/track/1OOtq8tRnDM8kG2gqUPjAj",
-      "durationMs": 258040,
-      "playedAt": "2026-12-30T15:44:32.662Z"
     }
   ],
   "topArtists": [
