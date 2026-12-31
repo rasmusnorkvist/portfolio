@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-31T17:59:39.879Z",
+  "updatedAt": "2026-12-31T23:24:04.975Z",
   "nowPlaying": null,
   "recentlyPlayed": [
+    {
+      "name": "Forever Alone",
+      "artists": [
+        "Kakkmaddafakka"
+      ],
+      "album": "Six Months Is a Long Time",
+      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273d82dfe272628f423962bbe3f",
+      "url": "https://open.spotify.com/track/5d0MNrb8EWHfYJvM0jf4cS",
+      "durationMs": 256467,
+      "playedAt": "2026-12-30T16:56:09.381Z"
+    },
     {
       "name": "Meet Me Halfway",
       "artists": [
@@ -101,17 +112,6 @@
       "url": "https://open.spotify.com/track/4G2Hbfwvn3oH7LxxPXjjGn",
       "durationMs": 178560,
       "playedAt": "2026-12-30T16:24:49.332Z"
-    },
-    {
-      "name": "Paradise",
-      "artists": [
-        "Coldplay"
-      ],
-      "album": "Mylo Xyloto",
-      "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273de0cd11d7b31c3bd1fd5983d",
-      "url": "https://open.spotify.com/track/6nek1Nin9q48AVZcWs9e9D",
-      "durationMs": 278719,
-      "playedAt": "2026-12-30T16:21:53.850Z"
     }
   ],
   "topArtists": [
