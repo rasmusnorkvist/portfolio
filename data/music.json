@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:24:04.975Z",
+  "updatedAt": "2027-01-01T03:54:20.379Z",
   "nowPlaying": null,
   "recentlyPlayed": [
     {
@@ -140,12 +140,6 @@
       "genres": []
     },
     {
-      "name": "berlioz",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3a9ab7733c4e6f95251a806b",
-      "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141",
-      "genres": []
-    },
-    {
       "name": "MF DOOM",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6c8167ef48a872b6f190078f",
       "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL",
@@ -161,6 +155,12 @@
       "name": "Labi Siffre",
       "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebbac42447a71cc398fad2efac",
       "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX",
+      "genres": []
+    },
+    {
+      "name": "Guru",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba52ca5ab39f130ff72647ebb",
+      "url": "https://open.spotify.com/artist/6xyaria4AcxjRuJZLkWvMW",
       "genres": []
     }
   ],
